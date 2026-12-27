@@ -9,8 +9,13 @@ portfolio/
 ├── index.html                 ← estrutura semântica (hero, projetos, stack, sobre, CTA)
 ├── css/style.css              ← design system (variáveis no topo: cores, raio, fontes)
 ├── js/app.js                  ← render dos cards, filtros, animações, menu mobile
-├── data/projects.json         ← FONTE ÚNICA dos projetos exibidos
-├── database/schema.sql        ← modelagem MySQL + seeds dos 6 projetos + VIEW
+├── css/projeto.css            ← visual das páginas de apresentação
+├── js/projeto.js              ← ampliar fotos nas páginas de apresentação
+├── data/projects.json         ← cartões da página inicial
+├── data/vitrines.json         ← textos das páginas de apresentação
+├── projetos/                  ← páginas "Ver projeto" (<slug>.html) + imagens/
+├── scripts/gerar_vitrines.py  ← gera as páginas e os README das vitrines
+├── database/schema.sql        ← modelagem MySQL + seeds dos projetos + VIEW
 ├── scripts/export_projects.py ← MySQL → data/projects.json
 ├── locadora/                  ← front-end do Sistema de Locadora (aberto pelo card)
 └── assets/                    ← favicon.svg + imagens (capas, foto)
@@ -36,14 +41,11 @@ Ou use a extensão **Live Server** do VS Code.
 Links com `SEU-USUARIO`, `SEU-LINK` ou `SEUNUMERO` aparecem como **botão
 desativado ("Em breve")**, então o site já pode ir ao ar e você vai trocando aos poucos.
 
-- [ ] `index.html`: WhatsApp → `https://wa.me/55DDDNUMERO`
-- [x] `index.html`: LinkedIn → `https://www.linkedin.com/in/lucas-pacifico/`
-- [x] `index.html`: GitHub → `https://github.com/LucasPacifico0`
-- [ ] `data/projects.json`: `github_url` de cada projeto quando o repositório ficar **público** (ex.: `https://github.com/LucasPacifico0/Projeto-Locadora-`)
-- [ ] `data/projects.json`: `live_url` da Clínica Dra. Gabriela Medeiros e da Tonny Cabelos
-- [ ] `data/projects.json`: `live_url` do EveryCapital quando o everycapital.com.br estiver no ar
-- [ ] Repita as mesmas trocas em `database/schema.sql` se for usar o MySQL
-- [ ] (Opcional) capas em `assets/` + campo `cover_image`
+- [x] WhatsApp, LinkedIn e GitHub no `index.html`
+- [x] "Ver projeto" de cada cartão abre `projetos/<slug>.html`
+- [x] O botão **GitHub** aparece sozinho quando existir um repositório público com o nome que está em `github_repo`
+- [ ] Trocar as ilustrações da Clínica Dra. Gabriela Medeiros e da Tonny Cabelos por telas reais
+      (mesmo nome de arquivo em `projetos/imagens/`)
 
 Dica: no VS Code, `Ctrl+Shift+F` → busque `SEU` para achar todos de uma vez.
 
