@@ -1,0 +1,1050 @@
+{
+  "everyfounder": {
+    "intro": [
+      "Muito negócio bom ainda não tem site porque o processo assusta: jargão, preço que não cabe e ninguém para explicar. A EveryFounder nasceu para resolver isso.",
+      "É a minha empresa de criação de marca, site e presença digital para micro e pequenas empresas, com um processo padronizado do primeiro contato até o site no ar."
+    ],
+    "fatos": [
+      [
+        "Papel",
+        "Fundador, design e desenvolvimento"
+      ],
+      [
+        "Público",
+        "Micro e pequenas empresas"
+      ],
+      [
+        "Clientes",
+        "Clínica Dra. Gabriela Medeiros e Tonny Cabelos"
+      ],
+      [
+        "Situação",
+        "Ativo"
+      ]
+    ],
+    "recursos": [
+      [
+        "Simulador na página inicial",
+        "O visitante escreve o nome do negócio e vê um site com esse nome sendo montado na hora, com um terminal mostrando cada etapa."
+      ],
+      [
+        "Cadastro em três passos",
+        "Quem vem do simulador já chega com o nome, o tipo de projeto e a cor preenchidos."
+      ],
+      [
+        "Área do cliente",
+        "Mostra o andamento, a prévia do site e a paleta de partida da marca."
+      ],
+      [
+        "Acessibilidade desde o início",
+        "Contraste, navegação por teclado e textos claros fazem parte do padrão de entrega."
+      ]
+    ],
+    "telas": [
+      [
+        "inicio",
+        "Página inicial",
+        "O simulador monta o site do visitante ao lado da chamada principal."
+      ],
+      [
+        "como-funciona",
+        "Como funciona",
+        "As quatro etapas do processo seguem a pirâmide da marca, de baixo para cima."
+      ]
+    ],
+    "passos": [
+      [
+        "Cadastro",
+        "O cliente conta sobre o negócio em três passos rápidos."
+      ],
+      [
+        "Conversa inicial",
+        "Alinhamos objetivo, conteúdo e referências pelo WhatsApp."
+      ],
+      [
+        "Criação",
+        "Marca e site saem do papel, com acompanhamento pela área do cliente."
+      ],
+      [
+        "Lançamento",
+        "Site no ar e suporte para continuar crescendo."
+      ]
+    ],
+    "tecnologia": [
+      [
+        "Interface",
+        "HTML, CSS e JavaScript, sem framework"
+      ],
+      [
+        "Design",
+        "Identidade própria em grafite, ciano e amarelo, com Manrope, Inter e JetBrains Mono"
+      ],
+      [
+        "Qualidade",
+        "Layout responsivo, SEO e contraste no padrão WCAG AA"
+      ]
+    ],
+    "estado": "Projeto ativo, com dois clientes atendidos.",
+    "proximos": [],
+    "aviso": "As telas mostram uma empresa fictícia (Nuvem Labs) no simulador."
+  },
+  "everycapital": {
+    "intro": [
+      "Extrato de banco mostra o que aconteceu, mas não ajuda a decidir. O EveryCapital junta contas, despesas, metas e mercado em um só lugar e mostra para onde o dinheiro vai.",
+      "É um produto em construção, pensado para uso pessoal e empresarial, com um plano grátis e um Premium."
+    ],
+    "fatos": [
+      [
+        "Papel",
+        "Idealizador e fundador: produto, banco de dados, API, front-end e SEO"
+      ],
+      [
+        "Equipe",
+        "Em dupla com Henrique Alencar"
+      ],
+      [
+        "Testes",
+        "66 testes automáticos"
+      ],
+      [
+        "Situação",
+        "Em desenvolvimento"
+      ]
+    ],
+    "recursos": [
+      [
+        "Contas e lançamentos",
+        "Corrente, reserva, investimentos, carteira e cartão, com saldo calculado a partir dos lançamentos."
+      ],
+      [
+        "Compra parcelada",
+        "Uma compra em 10 vezes vira 10 lançamentos mensais, e o formulário mostra o resultado antes de salvar."
+      ],
+      [
+        "Orçamento com alertas",
+        "Aviso ao chegar em 80% do limite, no estouro e quando uma conta vai vencer."
+      ],
+      [
+        "Metas",
+        "Objetivos de reserva com progresso e prazo."
+      ],
+      [
+        "Mercado",
+        "Ações da B3, câmbio e criptomoedas, com conversor de moedas."
+      ],
+      [
+        "Relatórios em PDF",
+        "Evolução do patrimônio, distribuição das despesas e taxa de poupança."
+      ]
+    ],
+    "telas": [
+      [
+        "visao-geral",
+        "Visão geral",
+        "Saldo, receitas e despesas do mês, fluxo de caixa e nota de saúde financeira."
+      ],
+      [
+        "inicio",
+        "Página inicial",
+        "Apresentação do produto e dos planos."
+      ],
+      [
+        "extrato",
+        "Extrato",
+        "Filtros por período, tipo, categoria, conta e situação."
+      ],
+      [
+        "lancamentos-parcelar",
+        "Lançamento parcelado",
+        "A prévia das parcelas aparece antes de salvar."
+      ],
+      [
+        "metas",
+        "Metas",
+        "Quanto falta e até quando."
+      ],
+      [
+        "mercado",
+        "Mercado",
+        "Cotações da bolsa, do câmbio e de criptomoedas."
+      ],
+      [
+        "relatorios",
+        "Relatórios",
+        "A leitura do período em gráficos, pronta para exportar."
+      ],
+      [
+        "celular-visao-geral",
+        "Visão geral no celular",
+        "A mesma leitura em tela pequena."
+      ],
+      [
+        "celular-extrato",
+        "Extrato no celular",
+        "Lançamentos em lista, fáceis de tocar."
+      ]
+    ],
+    "passos": [],
+    "tecnologia": [
+      [
+        "Interface",
+        "HTML, JavaScript sem framework e Tailwind CSS"
+      ],
+      [
+        "Servidor",
+        "Node.js"
+      ],
+      [
+        "Banco de dados",
+        "MySQL 8"
+      ],
+      [
+        "Integrações",
+        "brapi.dev (B3), AwesomeAPI (câmbio e cripto) e login com Google"
+      ],
+      [
+        "Segurança",
+        "Senhas com scrypt, sessão protegida, limite de tentativas e dados isolados por usuário"
+      ],
+      [
+        "Produção",
+        "Nginx e PM2"
+      ]
+    ],
+    "equipe": [
+      [
+        "Lucas Pacífico",
+        "https://github.com/LucasPacifico0",
+        "Idealizador e fundador: estratégia do produto, banco de dados, API, primeira versão, front-end e SEO"
+      ],
+      [
+        "Henrique Alencar",
+        "https://github.com/HenriqueAlencar5",
+        "Segurança, concorrência, parcelamento, build e infraestrutura de produção"
+      ]
+    ],
+    "estado": "Em desenvolvimento.",
+    "proximos": [
+      "Recuperação de senha e confirmação de e-mail",
+      "Pagamento do plano Premium",
+      "Cartão de crédito com fatura",
+      "Transferências entre contas",
+      "Área de investimentos"
+    ],
+    "aviso": "Todas as telas usam dados fictícios."
+  },
+  "revizai": {
+    "intro": [
+      "Cronograma pronto trata todo estudante igual. Só que cada um erra coisas diferentes e nem todo dia rende do mesmo jeito.",
+      "O RevizAI cruza três informações para montar o plano do dia: o que mais cai no ENEM, o que a pessoa mais erra e quanta energia ela tem agora. O foco é quem disputa vagas concorridas, como Medicina e Computação."
+    ],
+    "fatos": [
+      [
+        "Papel",
+        "Criador: produto, dados, IA e interface"
+      ],
+      [
+        "Público",
+        "Vestibulandos do ENEM"
+      ],
+      [
+        "Testes",
+        "40 testes automáticos"
+      ],
+      [
+        "Situação",
+        "Em desenvolvimento"
+      ]
+    ],
+    "recursos": [
+      [
+        "Plano do dia ajustado",
+        "O assunto mais difícil entra no horário de mais energia, e a ordem muda quando o cansaço sobe."
+      ],
+      [
+        "Previsão por assunto",
+        "Um mapa de calor mostra a chance de cada tema aparecer, sempre com margem de erro."
+      ],
+      [
+        "Modo Foco",
+        "Uma questão por vez, sem menu nem distração, com pausas no ritmo Pomodoro."
+      ],
+      [
+        "Check-in e check-out",
+        "O estudante informa como está, ou usa o relógio. No fim do dia, registra a causa dos erros."
+      ],
+      [
+        "Relatórios em PDF",
+        "Desempenho, energia e evolução em um documento para guardar ou mostrar ao professor."
+      ],
+      [
+        "Privacidade",
+        "Dados de saúde só com consentimento, e nenhuma promessa de aprovação."
+      ]
+    ],
+    "telas": [
+      [
+        "painel",
+        "Painel do dia",
+        "Plano, cansaço agora e sequência de estudos na mesma tela."
+      ],
+      [
+        "previsao",
+        "Desempenho e previsão",
+        "Acertos por matéria, horário de melhor rendimento e assuntos com maior chance de cair."
+      ],
+      [
+        "modo-foco",
+        "Modo Foco",
+        "Só a questão e o tempo."
+      ],
+      [
+        "escuro",
+        "Tema escuro",
+        "Para estudar à noite sem cansar a vista."
+      ],
+      [
+        "planos",
+        "Planos",
+        "Gratuito, Básico e Premium."
+      ]
+    ],
+    "passos": [
+      [
+        "Entender a prova",
+        "Um modelo de linguagem separa as questões por matéria e assunto."
+      ],
+      [
+        "Entender o estudante",
+        "O sistema junta acertos, erros, horários e o nível de energia."
+      ],
+      [
+        "Prever",
+        "Um modelo estatístico estima a chance de cada assunto, com intervalo de confiança."
+      ],
+      [
+        "Agir",
+        "O plano do dia é montado e se ajusta conforme o estudo avança."
+      ]
+    ],
+    "tecnologia": [
+      [
+        "Inteligência",
+        "Classificação de texto (TF-IDF com Naive Bayes) e Random Forest para a previsão"
+      ],
+      [
+        "Servidor",
+        "Python com FastAPI"
+      ],
+      [
+        "Banco de dados",
+        "MySQL em modelo estrela, pronto para análise"
+      ],
+      [
+        "Interface",
+        "HTML, Tailwind CSS, JavaScript e Chart.js"
+      ],
+      [
+        "Análise",
+        "Power BI"
+      ],
+      [
+        "Acessibilidade",
+        "Nota 100 no Lighthouse"
+      ]
+    ],
+    "estado": "Em desenvolvimento. A interface funciona com dados de exemplo.",
+    "proximos": [
+      "Ligar a interface ao servidor",
+      "Treinar com as provas oficiais do INEP",
+      "Abrir para os primeiros estudantes"
+    ],
+    "aviso": "As telas usam uma estudante e números fictícios."
+  },
+  "painel-garmin": {
+    "intro": [
+      "O relógio coleta muita coisa, mas a resposta fica espalhada em várias telas do celular. Eu queria abrir o computador e entender o dia de uma vez.",
+      "Por isso criei um widget que fica na mesa do Mac, busca os dados do Garmin sozinho e junta tudo em um painel: como estou hoje, quanto treinei e como venho evoluindo."
+    ],
+    "fatos": [
+      [
+        "Papel",
+        "Projeto pessoal, criado com o Claude"
+      ],
+      [
+        "Onde roda",
+        "Widget nativo no macOS"
+      ],
+      [
+        "Atualização",
+        "A cada 15 minutos"
+      ],
+      [
+        "Situação",
+        "Em uso"
+      ]
+    ],
+    "recursos": [
+      [
+        "Como estou hoje",
+        "Energia, sono, variabilidade cardíaca, prontidão e carga da semana no topo da tela."
+      ],
+      [
+        "Corpo em 3D",
+        "Um modelo que gira e pinta cada músculo conforme a fadiga estimada dos últimos treinos."
+      ],
+      [
+        "Ficha pelo Claude",
+        "Mando o treino de musculação na conversa, e ele aparece no widget em segundos. Se o Mac estiver desligado, entra quando ligar."
+      ],
+      [
+        "Volume e zonas",
+        "Horas por semana, tipo de treino e tempo em cada zona de frequência cardíaca."
+      ],
+      [
+        "Constância",
+        "Um ano de treinos em um mapa de calor, com as conexões entre os esportes."
+      ],
+      [
+        "Calendário",
+        "Cada treino no seu dia, com cor por modalidade."
+      ]
+    ],
+    "telas": [
+      [
+        "hoje",
+        "Hoje",
+        "Energia do dia, sono, prontidão e a fadiga de cada músculo no corpo em 3D."
+      ],
+      [
+        "volume",
+        "Volume e zonas",
+        "Doze semanas de treino, duração média e intensidade."
+      ],
+      [
+        "constancia",
+        "Constância e conexões",
+        "O ano inteiro de treinos e como as modalidades se relacionam."
+      ],
+      [
+        "desempenho",
+        "Desempenho",
+        "Ritmo na corrida, eficiência aeróbica e séries por músculo."
+      ],
+      [
+        "calendario",
+        "Calendário",
+        "O mês de treinos, dia a dia."
+      ]
+    ],
+    "passos": [
+      [
+        "O relógio registra",
+        "Treinos, sono e recuperação vão para a conta do Garmin."
+      ],
+      [
+        "O coletor busca",
+        "Um programa em Python lê os dados novos a cada 15 minutos e guarda no próprio Mac."
+      ],
+      [
+        "O Claude completa",
+        "A ficha de musculação enviada em conversa entra junto com os dados do relógio."
+      ],
+      [
+        "O widget mostra",
+        "O painel se atualiza sozinho, sem abrir aplicativo nenhum."
+      ]
+    ],
+    "tecnologia": [
+      [
+        "Coleta",
+        "Python"
+      ],
+      [
+        "Painel",
+        "HTML, JavaScript e WebGL para o corpo em 3D"
+      ],
+      [
+        "Widget",
+        "Janela nativa do macOS, aberta no login"
+      ],
+      [
+        "Assistente",
+        "Claude, para registrar treinos em conversa"
+      ],
+      [
+        "Privacidade",
+        "A senha não fica salva e os dados ficam no computador"
+      ]
+    ],
+    "estado": "Em uso no dia a dia.",
+    "proximos": [],
+    "aviso": "As telas usam dados fictícios. A fadiga muscular é uma estimativa, não uma medida médica. Projeto pessoal, sem vínculo com a Garmin ou a Anthropic."
+  },
+  "jarvis": {
+    "intro": [
+      "A ideia começou com uma pergunta simples: dá para usar o computador falando, em português, sem pagar assinatura e sem mandar a minha voz para um servidor?",
+      "O Jarvis é a resposta. Ele fica ligado em segundo plano, escuta quando é chamado, faz o que foi pedido e responde em voz alta."
+    ],
+    "fatos": [
+      [
+        "Papel",
+        "Projeto pessoal, criado com o Claude"
+      ],
+      [
+        "Onde roda",
+        "Mac e Windows"
+      ],
+      [
+        "Privacidade",
+        "O áudio não é gravado nem enviado"
+      ],
+      [
+        "Situação",
+        "Em uso no Mac, em evolução"
+      ]
+    ],
+    "recursos": [
+      [
+        "Abre tudo por voz",
+        "Projetos, sites e os aplicativos instalados na máquina."
+      ],
+      [
+        "Mãos livres",
+        "Digita por ditado, clica, rola a página e troca de janela."
+      ],
+      [
+        "Resumo do dia",
+        "Às 7h, conta em voz alta o que tem na agenda, nas tarefas e nos treinos."
+      ],
+      [
+        "Tarefas, lembretes e foco",
+        "Anota, lembra na hora certa e controla blocos de concentração."
+      ],
+      [
+        "Agenda e e-mail",
+        "Leitura opcional, sem permissão para apagar ou enviar nada."
+      ],
+      [
+        "Painel que reage",
+        "Uma esfera em 3D se move com a voz, e um anel de 24 horas mostra o dia."
+      ]
+    ],
+    "telas": [
+      [
+        "tarde",
+        "Respondendo",
+        "A esfera reage à fala enquanto o painel mostra tarefas, agenda e treinos."
+      ],
+      [
+        "manha",
+        "Ouvindo, de manhã",
+        "O começo do dia, com o resumo pronto para ser lido em voz alta."
+      ]
+    ],
+    "passos": [
+      [
+        "Ouvir",
+        "O microfone só vira comando depois que o Jarvis é chamado."
+      ],
+      [
+        "Entender",
+        "A fala vira texto e a inteligência local descobre a intenção."
+      ],
+      [
+        "Fazer",
+        "O pedido vira uma ação no computador, dentro de uma lista do que é permitido."
+      ],
+      [
+        "Responder",
+        "O Jarvis confirma em voz alta e atualiza o painel."
+      ]
+    ],
+    "tecnologia": [
+      [
+        "Escuta",
+        "Whisper, rodando no computador"
+      ],
+      [
+        "Voz",
+        "Kokoro, em português"
+      ],
+      [
+        "Inteligência",
+        "Modelos locais com Ollama"
+      ],
+      [
+        "Dados",
+        "SQLite, no próprio computador"
+      ],
+      [
+        "Painel",
+        "HTML, JavaScript e 3D"
+      ]
+    ],
+    "estado": "Em uso no Mac e em evolução constante.",
+    "proximos": [],
+    "aviso": "As telas usam dados fictícios."
+  },
+  "everynutri": {
+    "intro": [
+      "O plano alimentar sai da consulta em PDF e, em poucos dias, fica esquecido no celular. O EveryNutri transforma esse plano em acompanhamento diário.",
+      "O paciente registra as refeições do jeito que fala, em colheres, fatias e copos, e vê na hora quanto falta para cumprir o que a nutricionista prescreveu."
+    ],
+    "fatos": [
+      [
+        "Papel",
+        "Criador: produto e desenvolvimento"
+      ],
+      [
+        "Público",
+        "Nutricionistas e pacientes"
+      ],
+      [
+        "Alimentos",
+        "608, com a tabela TACO completa"
+      ],
+      [
+        "Situação",
+        "MVP"
+      ]
+    ],
+    "recursos": [
+      [
+        "Diário em medidas caseiras",
+        "Colher, concha, fatia ou copo, com as calorias calculadas na hora."
+      ],
+      [
+        "Metas do plano",
+        "Calorias, carboidratos, proteínas, gorduras, fibras e água, sempre com o que falta."
+      ],
+      [
+        "Evolução",
+        "Doze medidas de bioimpedância, circunferências e fotos ao longo do tempo."
+      ],
+      [
+        "Relatório em PDF",
+        "O período resumido para levar à próxima consulta."
+      ],
+      [
+        "Painel da nutricionista",
+        "Preparado para ela acompanhar os pacientes em tempo real."
+      ],
+      [
+        "Instala no celular",
+        "Funciona como aplicativo, com lembretes de refeição e de água."
+      ]
+    ],
+    "telas": [
+      [
+        "painel",
+        "Painel",
+        "O dia em números: calorias, macronutrientes, água e refeições."
+      ],
+      [
+        "inicio",
+        "Página inicial",
+        "A proposta explicada para nutricionistas e pacientes."
+      ],
+      [
+        "diario",
+        "Diário alimentar",
+        "Cada refeição com seus alimentos e medidas caseiras."
+      ],
+      [
+        "evolucao",
+        "Evolução",
+        "Peso, composição corporal e circunferências."
+      ],
+      [
+        "relatorios",
+        "Relatórios",
+        "O que vai para a consulta, pronto para salvar em PDF."
+      ]
+    ],
+    "passos": [
+      [
+        "Consulta",
+        "A nutricionista define o plano e as metas."
+      ],
+      [
+        "Rotina",
+        "O paciente registra as refeições durante o dia."
+      ],
+      [
+        "Relatório",
+        "O período vira um resumo em PDF."
+      ],
+      [
+        "Próxima consulta",
+        "A conversa começa com dados reais, não com memória."
+      ]
+    ],
+    "tecnologia": [
+      [
+        "Interface",
+        "HTML, CSS e JavaScript, sem framework"
+      ],
+      [
+        "Alimentos",
+        "Tabela TACO completa, com 596 itens, e mais 12 cadastrados"
+      ],
+      [
+        "Nuvem",
+        "Supabase com PostgreSQL, opcional, com acesso separado por usuário"
+      ],
+      [
+        "Qualidade",
+        "29 testes de permissão de acesso"
+      ],
+      [
+        "Privacidade",
+        "Termos e consentimento pensados para a LGPD"
+      ]
+    ],
+    "estado": "MVP funcional no navegador. A versão em nuvem está pronta para o primeiro teste real.",
+    "proximos": [
+      "Ativar as contas na nuvem",
+      "Testar com as primeiras nutricionistas"
+    ],
+    "aviso": "A paciente e a nutricionista das telas são fictícias."
+  },
+  "radar-estagios": {
+    "intro": [
+      "Procurar estágio é abrir os mesmos sites todos os dias e reler as mesmas vagas. Resolvi automatizar essa parte.",
+      "O Radar busca as vagas, limpa os dados, tira as repetidas e mostra só o que importa, com as mais novas no topo."
+    ],
+    "fatos": [
+      [
+        "Papel",
+        "Criador: dados, servidor e interface"
+      ],
+      [
+        "Fontes",
+        "Gupy e ProgramaThor"
+      ],
+      [
+        "Coleta",
+        "Programada a cada 6 horas"
+      ],
+      [
+        "Situação",
+        "MVP"
+      ]
+    ],
+    "recursos": [
+      [
+        "Coleta programada",
+        "Os robôs rodam sozinhos em horários definidos."
+      ],
+      [
+        "Sem repetição",
+        "A mesma vaga publicada em dois lugares aparece uma vez só."
+      ],
+      [
+        "Filtro inteligente",
+        "Separa estágio de verdade de vaga júnior ou de outra área."
+      ],
+      [
+        "Aderência ao perfil",
+        "Cada vaga recebe uma nota conforme as tecnologias pedidas."
+      ],
+      [
+        "Busca rápida",
+        "Filtros por modalidade, área, empresa e tecnologia."
+      ],
+      [
+        "Vagas encerradas",
+        "O que sai do ar deixa de aparecer no painel."
+      ]
+    ],
+    "telas": [
+      [
+        "feed",
+        "Painel de vagas",
+        "Total de vagas, novas nas últimas 24 horas e a lista mais recente."
+      ],
+      [
+        "filtros",
+        "Filtro por modalidade",
+        "Só as vagas remotas, com a nota de aderência em cada cartão."
+      ]
+    ],
+    "passos": [
+      [
+        "Buscar",
+        "Os robôs leem os sites de vagas."
+      ],
+      [
+        "Limpar",
+        "Os dados são padronizados e as repetidas saem."
+      ],
+      [
+        "Classificar",
+        "Cada vaga recebe área, modalidade e nota."
+      ],
+      [
+        "Mostrar",
+        "O painel consulta o banco e exibe as novas primeiro."
+      ]
+    ],
+    "tecnologia": [
+      [
+        "Coleta",
+        "Python"
+      ],
+      [
+        "Servidor",
+        "FastAPI"
+      ],
+      [
+        "Banco de dados",
+        "MySQL"
+      ],
+      [
+        "Interface",
+        "HTML, Tailwind CSS e JavaScript"
+      ]
+    ],
+    "estado": "MVP, com a interface funcionando em modo de demonstração.",
+    "proximos": [
+      "Validar a coleta nos sites por algumas semanas",
+      "Avisar quando surgir uma vaga com nota alta"
+    ],
+    "aviso": "As vagas e as empresas das telas são fictícias."
+  },
+  "clinica-dra-gabriela": {
+    "intro": [
+      "Antes de marcar uma consulta, o paciente procura saber quem é a médica. O site precisava responder isso com clareza e passar confiança.",
+      "Refiz o site da Dra. Gabriela Medeiros, angiologista e cirurgiã vascular, com um visual mais atual e com os vídeos educativos que ela já produzia para o Instagram."
+    ],
+    "fatos": [
+      [
+        "Papel",
+        "Design e desenvolvimento, pela EveryFounder"
+      ],
+      [
+        "Cliente",
+        "Dra. Gabriela Medeiros"
+      ],
+      [
+        "Área",
+        "Angiologia e cirurgia vascular"
+      ],
+      [
+        "Situação",
+        "Aprovado pela cliente"
+      ]
+    ],
+    "recursos": [
+      [
+        "Abertura animada",
+        "Apresenta a especialidade logo na primeira tela."
+      ],
+      [
+        "Tratamentos",
+        "Cada procedimento explicado em linguagem simples."
+      ],
+      [
+        "Vídeos educativos",
+        "Um carrossel com os conteúdos da médica, com som ao passar o mouse."
+      ],
+      [
+        "Perguntas frequentes",
+        "As dúvidas mais comuns respondidas antes da consulta."
+      ],
+      [
+        "Agendamento",
+        "Botão de WhatsApp sempre por perto."
+      ]
+    ],
+    "telas": [
+      [
+        "ilustracao",
+        "Ilustração do projeto",
+        "Representação do layout. Não é uma captura do site publicado."
+      ]
+    ],
+    "passos": [],
+    "tecnologia": [
+      [
+        "Interface",
+        "React com Vite"
+      ],
+      [
+        "Estilo",
+        "Tailwind CSS"
+      ],
+      [
+        "Qualidade",
+        "Layout responsivo e atenção à segurança do site"
+      ]
+    ],
+    "estado": "Concluído e aprovado pela cliente.",
+    "proximos": [],
+    "aviso": ""
+  },
+  "tonny-cabelos": {
+    "intro": [
+      "Página comercial para um salão de beleza, feita com um único objetivo: transformar a visita em horário marcado.",
+      "Cada parte da página leva à próxima: o que o salão oferece, por que confiar e como agendar."
+    ],
+    "fatos": [
+      [
+        "Papel",
+        "Design e desenvolvimento, pela EveryFounder"
+      ],
+      [
+        "Cliente",
+        "Tonny Cabelos"
+      ],
+      [
+        "Objetivo",
+        "Agendamento"
+      ],
+      [
+        "Situação",
+        "Concluído"
+      ]
+    ],
+    "recursos": [
+      [
+        "Proposta no topo",
+        "Quem chega entende o serviço em poucos segundos."
+      ],
+      [
+        "Serviços",
+        "Lista clara do que o salão faz."
+      ],
+      [
+        "Prova social",
+        "A confiança vem antes do convite para agendar."
+      ],
+      [
+        "Botão sempre visível",
+        "O agendamento está a um toque em qualquer ponto da página."
+      ]
+    ],
+    "telas": [
+      [
+        "ilustracao",
+        "Ilustração do projeto",
+        "Representação do layout. Não é uma captura do site publicado."
+      ]
+    ],
+    "passos": [],
+    "tecnologia": [
+      [
+        "Interface",
+        "HTML, CSS e JavaScript"
+      ],
+      [
+        "Busca",
+        "SEO"
+      ],
+      [
+        "Layout",
+        "Responsivo"
+      ]
+    ],
+    "estado": "Concluído.",
+    "proximos": [],
+    "aviso": ""
+  },
+  "projeto-locadora": {
+    "intro": [
+      "Começou como um sistema de linha de comando em Python, feito para praticar regras de negócio. Depois ganhou uma interface web completa.",
+      "O sistema cuida da frota, dos clientes e da equipe, calcula o valor da locação com seguro e desconto e emite o comprovante."
+    ],
+    "fatos": [
+      [
+        "Papel",
+        "Criador: regras de negócio e interface"
+      ],
+      [
+        "Frota de exemplo",
+        "20 carros de 14 modelos"
+      ],
+      [
+        "Interfaces",
+        "Linha de comando e web"
+      ],
+      [
+        "Situação",
+        "Concluído"
+      ]
+    ],
+    "recursos": [
+      [
+        "Cálculo em tempo real",
+        "O valor muda enquanto o atendente escolhe o carro e os dias."
+      ],
+      [
+        "Desconto progressivo",
+        "5%, 10% ou 20%, conforme a duração da locação."
+      ],
+      [
+        "Seguro",
+        "Acréscimo de 25% calculado automaticamente."
+      ],
+      [
+        "Controle da frota",
+        "Carro alugado sai da lista e volta quando é devolvido."
+      ],
+      [
+        "Comprovante",
+        "Resumo da locação pronto para copiar."
+      ],
+      [
+        "Relatório",
+        "Receita, seguros e locações em andamento."
+      ]
+    ],
+    "telas": [
+      [
+        "painel",
+        "Painel",
+        "Receita, locações em andamento e disponibilidade da frota."
+      ],
+      [
+        "nova-locacao",
+        "Nova locação",
+        "Escolha do carro e valor calculado ao lado."
+      ],
+      [
+        "comprovante",
+        "Comprovante",
+        "Todos os valores detalhados."
+      ],
+      [
+        "frota",
+        "Frota",
+        "Os modelos, as diárias e a situação de cada carro."
+      ],
+      [
+        "relatorio",
+        "Relatório",
+        "As locações e os totais do período."
+      ]
+    ],
+    "passos": [],
+    "tecnologia": [
+      [
+        "Regras de negócio",
+        "Python"
+      ],
+      [
+        "Interface",
+        "HTML, CSS e JavaScript, sem framework"
+      ]
+    ],
+    "estado": "Concluído, com demonstração aberta para testar.",
+    "proximos": [],
+    "aviso": "Clientes, equipe e placas são fictícios.",
+    "demo": [
+      "../locadora/",
+      "https://lucaspacifico0.github.io/Portfolio/locadora/",
+      "Abrir demonstração"
+    ]
+  }
+}

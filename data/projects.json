@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-29",
+  "generated_at": "2026-12-27",
   "projects": [
     {
       "slug": "everyfounder",
@@ -14,8 +14,8 @@
         "web_dev"
       ],
       "github_url": null,
-      "live_url": null,
-      "cover_image": null,
+      "live_url": "projetos/everyfounder.html",
+      "cover_image": "projetos/imagens/everyfounder-inicio.webp",
       "is_featured": true,
       "featured_order": 1,
       "stack": [
@@ -49,13 +49,14 @@
           "unit": null,
           "type": "technical"
         }
-      ]
+      ],
+      "github_repo": "Vitrine-EveryFounder"
     },
     {
       "slug": "everycapital",
       "title": "EveryCapital",
       "tagline": "Gestão financeira pessoal e empresarial (CPF/CNPJ) orientada a dados.",
-      "summary": "Plataforma completa de controle financeiro com categorização de despesas, relatórios e dashboards analíticos. Modelagem relacional que separa perfis CPF e CNPJ e prepara a base para categorização automática com IA.",
+      "summary": "Plataforma web de controle financeiro: contas, receitas e despesas, compras parceladas, metas, relatórios em PDF e cotações da bolsa, do câmbio e de criptomoedas. Plano grátis e Premium, com os limites aplicados no servidor.",
       "impact": "Transforma extrato bruto em decisão: para onde o dinheiro vai e o que ajustar.",
       "status": "in_progress",
       "category": "saas",
@@ -64,15 +65,15 @@
         "database",
         "ai_data"
       ],
-      "github_url": null,
-      "live_url": null,
-      "cover_image": null,
+      "github_url": "https://github.com/LucasPacifico0/Vitrine---EveryCapital",
+      "live_url": "projetos/everycapital.html",
+      "cover_image": "projetos/imagens/everycapital-visao-geral.webp",
       "is_featured": true,
       "featured_order": 2,
       "stack": [
         {
           "name": "JavaScript",
-          "highlight": true
+          "highlight": false
         },
         {
           "name": "Node.js",
@@ -87,11 +88,7 @@
           "highlight": true
         },
         {
-          "name": "HTML5",
-          "highlight": false
-        },
-        {
-          "name": "CSS3",
+          "name": "Tailwind CSS",
           "highlight": false
         },
         {
@@ -101,30 +98,225 @@
       ],
       "metrics": [
         {
-          "label": "Perfis suportados",
-          "value": "CPF + CNPJ",
+          "label": "Perfis",
+          "value": "Pessoal + Empresa",
           "unit": null,
           "type": "business"
         },
         {
           "label": "Modelo de negócio",
-          "value": "Freemium",
+          "value": "Grátis + Premium",
           "unit": null,
           "type": "business"
         },
         {
-          "label": "Camada analítica",
-          "value": "Dashboards",
+          "label": "Testes automáticos",
+          "value": "66",
+          "unit": null,
+          "type": "technical"
+        },
+        {
+          "label": "Equipe",
+          "value": "Dupla",
+          "unit": null,
+          "type": "business"
+        }
+      ],
+      "github_repo": null
+    },
+    {
+      "slug": "revizai",
+      "github_url": null,
+      "github_repo": "Vitrine-RevizAI",
+      "is_featured": false,
+      "title": "RevizAI",
+      "tagline": "Inteligência de estudos feita só para o ENEM.",
+      "summary": "Cruza o que mais cai na prova, o que o estudante mais erra e quanta energia ele tem no dia para montar o plano de estudo. Inclui Modo Foco, mapa de calor dos assuntos e relatórios em PDF.",
+      "impact": "Troca o cronograma fixo por um plano que muda com o estudante.",
+      "status": "in_progress",
+      "category": "ai_data",
+      "categories": [
+        "ai_data",
+        "database",
+        "saas"
+      ],
+      "featured_order": 3,
+      "cover_image": "projetos/imagens/revizai-painel.webp",
+      "stack": [
+        {
+          "name": "Python",
+          "highlight": true
+        },
+        {
+          "name": "FastAPI",
+          "highlight": true
+        },
+        {
+          "name": "Machine Learning",
+          "highlight": true
+        },
+        {
+          "name": "MySQL",
+          "highlight": true
+        },
+        {
+          "name": "Tailwind CSS",
+          "highlight": false
+        },
+        {
+          "name": "JavaScript",
+          "highlight": false
+        },
+        {
+          "name": "Power BI",
+          "highlight": false
+        },
+        {
+          "name": "Docker",
+          "highlight": false
+        }
+      ],
+      "metrics": [
+        {
+          "label": "Público",
+          "value": "ENEM",
+          "unit": null,
+          "type": "business"
+        },
+        {
+          "label": "Testes automáticos",
+          "value": "40",
           "unit": null,
           "type": "technical"
         }
-      ]
+      ],
+      "live_url": "projetos/revizai.html"
+    },
+    {
+      "slug": "painel-garmin",
+      "github_url": null,
+      "github_repo": "Vitrine-Painel-Garmin-Claude",
+      "is_featured": false,
+      "title": "Painel Garmin + Claude",
+      "tagline": "Meus treinos e minha recuperação na tela do Mac, atualizados sozinhos.",
+      "summary": "Widget grande que mora na mesa do Mac e lê os dados do relógio Garmin: energia, sono, carga de treino, evolução e um corpo em 3D com a fadiga estimada de cada músculo. A ficha de musculação é enviada pelo Claude, em conversa.",
+      "impact": "Responde em segundos se hoje é dia de treinar forte ou de descansar.",
+      "status": "active",
+      "category": "ai_data",
+      "categories": [
+        "ai_data"
+      ],
+      "featured_order": 4,
+      "cover_image": "projetos/imagens/painel-garmin-hoje.webp",
+      "stack": [
+        {
+          "name": "Python",
+          "highlight": true
+        },
+        {
+          "name": "Claude",
+          "highlight": true
+        },
+        {
+          "name": "Data Viz",
+          "highlight": true
+        },
+        {
+          "name": "JavaScript",
+          "highlight": false
+        },
+        {
+          "name": "WebGL",
+          "highlight": false
+        },
+        {
+          "name": "macOS",
+          "highlight": false
+        }
+      ],
+      "metrics": [
+        {
+          "label": "Atualização",
+          "value": "15",
+          "unit": "min",
+          "type": "technical"
+        },
+        {
+          "label": "Corpo em 3D",
+          "value": "Fadiga muscular",
+          "unit": null,
+          "type": "technical"
+        }
+      ],
+      "live_url": "projetos/painel-garmin.html"
+    },
+    {
+      "slug": "jarvis",
+      "github_url": null,
+      "github_repo": "Vitrine-Jarvis",
+      "is_featured": false,
+      "title": "Jarvis",
+      "tagline": "Assistente de voz em português que roda no próprio computador.",
+      "summary": "Abre aplicativos, projetos e sites, digita o que eu falo, clica, rola a página e cuida de tarefas e lembretes. Voz, escuta e inteligência rodam na máquina, sem mensalidade e sem enviar áudio para a internet.",
+      "impact": "Menos teclado e mouse: o computador obedece por voz.",
+      "status": "active",
+      "category": "ai_data",
+      "categories": [
+        "ai_data"
+      ],
+      "featured_order": 5,
+      "cover_image": "projetos/imagens/jarvis-tarde.webp",
+      "stack": [
+        {
+          "name": "Python",
+          "highlight": true
+        },
+        {
+          "name": "IA local",
+          "highlight": true
+        },
+        {
+          "name": "Reconhecimento de voz",
+          "highlight": true
+        },
+        {
+          "name": "Whisper",
+          "highlight": false
+        },
+        {
+          "name": "Ollama",
+          "highlight": false
+        },
+        {
+          "name": "SQLite",
+          "highlight": false
+        },
+        {
+          "name": "JavaScript",
+          "highlight": false
+        }
+      ],
+      "metrics": [
+        {
+          "label": "Áudio enviado",
+          "value": "Nenhum",
+          "unit": null,
+          "type": "technical"
+        },
+        {
+          "label": "Sistemas",
+          "value": "Mac + Windows",
+          "unit": null,
+          "type": "technical"
+        }
+      ],
+      "live_url": "projetos/jarvis.html"
     },
     {
       "slug": "everynutri",
       "title": "EveryNutri",
-      "tagline": "Planos alimentares, calorias e metas — nutricionista e paciente no mesmo lugar.",
-      "summary": "Aplicação web para nutricionistas e clientes gerenciarem planos alimentares, acompanhamento calórico e metas nutricionais, com banco relacional para histórico de evolução.",
+      "tagline": "O plano do consultório, seguido no dia a dia.",
+      "summary": "Aplicação web em que o paciente registra o que comeu em medidas caseiras, vê quanto falta para as metas do plano e chega à consulta com um relatório em PDF. Usa a tabela brasileira de alimentos TACO.",
       "impact": "Reduz o atrito entre consulta e rotina: o plano sai do PDF e vira acompanhamento.",
       "status": "mvp",
       "category": "saas",
@@ -133,57 +325,15 @@
         "database"
       ],
       "github_url": null,
-      "live_url": null,
-      "cover_image": null,
+      "live_url": "projetos/everynutri.html",
+      "cover_image": "projetos/imagens/everynutri-painel.webp",
       "is_featured": false,
-      "featured_order": 3,
+      "featured_order": 6,
       "stack": [
-        {
-          "name": "Python",
-          "highlight": true
-        },
-        {
-          "name": "MySQL",
-          "highlight": true
-        },
         {
           "name": "JavaScript",
           "highlight": true
-        }
-      ],
-      "metrics": [
-        {
-          "label": "Usuários",
-          "value": "Nutri + Paciente",
-          "unit": null,
-          "type": "business"
         },
-        {
-          "label": "Fase",
-          "value": "MVP",
-          "unit": null,
-          "type": "technical"
-        }
-      ]
-    },
-    {
-      "slug": "clinica-dra-gabriela",
-      "title": "Clínica Dra. Gabriela Medeiros",
-      "tagline": "Website responsivo para a área médica.",
-      "summary": "Website institucional responsivo construído com HTML, CSS e JavaScript Vanilla: hierarquia clara de informação, apresentação de especialidades e caminho direto para contato/agendamento.",
-      "impact": "Presença digital profissional que transmite confiança ao paciente antes da consulta.",
-      "status": "concluded",
-      "category": "client_work",
-      "categories": [
-        "client_work",
-        "web_dev"
-      ],
-      "github_url": null,
-      "live_url": "https://SEU-LINK-AQUI.com",
-      "cover_image": null,
-      "is_featured": false,
-      "featured_order": 4,
-      "stack": [
         {
           "name": "HTML5",
           "highlight": false
@@ -193,16 +343,135 @@
           "highlight": false
         },
         {
-          "name": "JavaScript",
-          "highlight": true
+          "name": "PostgreSQL",
+          "highlight": false
+        },
+        {
+          "name": "Supabase",
+          "highlight": false
+        },
+        {
+          "name": "PWA",
+          "highlight": false
         }
       ],
       "metrics": [
         {
-          "label": "Dependências",
-          "value": "0",
-          "unit": "libs",
+          "label": "Alimentos",
+          "value": "608",
+          "unit": null,
           "type": "technical"
+        },
+        {
+          "label": "Fase",
+          "value": "MVP",
+          "unit": null,
+          "type": "technical"
+        }
+      ],
+      "github_repo": "Vitrine-EveryNutri"
+    },
+    {
+      "slug": "radar-estagios",
+      "github_url": null,
+      "github_repo": "Vitrine-Radar-de-Estagios",
+      "is_featured": false,
+      "title": "Radar de Estágios",
+      "tagline": "Vagas de estágio em tecnologia reunidas em um só painel.",
+      "summary": "Robôs procuram vagas de estágio em sites de emprego, removem as repetidas, classificam por área e guardam no banco. O painel mostra as novas primeiro, com uma nota de aderência ao meu perfil.",
+      "impact": "Uma tela no lugar de várias buscas repetidas todo dia.",
+      "status": "mvp",
+      "category": "database",
+      "categories": [
+        "database",
+        "ai_data",
+        "web_dev"
+      ],
+      "featured_order": 7,
+      "cover_image": "projetos/imagens/radar-estagios-feed.webp",
+      "stack": [
+        {
+          "name": "Python",
+          "highlight": true
+        },
+        {
+          "name": "FastAPI",
+          "highlight": true
+        },
+        {
+          "name": "MySQL",
+          "highlight": true
+        },
+        {
+          "name": "Web Scraping",
+          "highlight": false
+        },
+        {
+          "name": "JavaScript",
+          "highlight": false
+        },
+        {
+          "name": "Tailwind CSS",
+          "highlight": false
+        }
+      ],
+      "metrics": [
+        {
+          "label": "Coleta",
+          "value": "a cada 6",
+          "unit": "h",
+          "type": "technical"
+        },
+        {
+          "label": "Testes automáticos",
+          "value": "10",
+          "unit": null,
+          "type": "technical"
+        }
+      ],
+      "live_url": "projetos/radar-estagios.html"
+    },
+    {
+      "slug": "clinica-dra-gabriela",
+      "title": "Clínica Dra. Gabriela Medeiros",
+      "tagline": "Site institucional para angiologia e cirurgia vascular.",
+      "summary": "Site da angiologista e cirurgiã vascular Dra. Gabriela Medeiros: apresentação, tratamentos, perguntas frequentes, carrossel de vídeos educativos e caminho direto para o agendamento pelo WhatsApp.",
+      "impact": "Presença digital profissional que transmite confiança ao paciente antes da consulta.",
+      "status": "concluded",
+      "category": "client_work",
+      "categories": [
+        "client_work",
+        "web_dev"
+      ],
+      "github_url": null,
+      "live_url": "projetos/clinica-dra-gabriela.html",
+      "cover_image": "projetos/imagens/clinica-dra-gabriela-ilustracao.webp",
+      "is_featured": false,
+      "featured_order": 8,
+      "stack": [
+        {
+          "name": "React",
+          "highlight": true
+        },
+        {
+          "name": "Vite",
+          "highlight": false
+        },
+        {
+          "name": "Tailwind CSS",
+          "highlight": false
+        },
+        {
+          "name": "JavaScript",
+          "highlight": false
+        }
+      ],
+      "metrics": [
+        {
+          "label": "Cliente",
+          "value": "Área médica",
+          "unit": null,
+          "type": "business"
         },
         {
           "label": "Layout",
@@ -210,7 +479,8 @@
           "unit": null,
           "type": "technical"
         }
-      ]
+      ],
+      "github_repo": "Vitrine-Clinica-Dra-Gabriela"
     },
     {
       "slug": "tonny-cabelos",
@@ -225,10 +495,10 @@
         "web_dev"
       ],
       "github_url": null,
-      "live_url": "https://SEU-LINK-AQUI.com",
-      "cover_image": null,
+      "live_url": "projetos/tonny-cabelos.html",
+      "cover_image": "projetos/imagens/tonny-cabelos-ilustracao.webp",
       "is_featured": false,
-      "featured_order": 5,
+      "featured_order": 9,
       "stack": [
         {
           "name": "HTML5",
@@ -260,7 +530,8 @@
           "unit": null,
           "type": "technical"
         }
-      ]
+      ],
+      "github_repo": "Vitrine-Tonny-Cabelos"
     },
     {
       "slug": "projeto-locadora",
@@ -275,10 +546,10 @@
         "web_dev"
       ],
       "github_url": null,
-      "live_url": "locadora/",
-      "cover_image": null,
+      "live_url": "projetos/projeto-locadora.html",
+      "cover_image": "projetos/imagens/projeto-locadora-painel.webp",
       "is_featured": false,
-      "featured_order": 6,
+      "featured_order": 10,
       "stack": [
         {
           "name": "Python",
@@ -314,7 +585,8 @@
           "unit": null,
           "type": "technical"
         }
-      ]
+      ],
+      "github_repo": "Vitrine-Locadora-de-Veiculos"
     }
   ]
 }
