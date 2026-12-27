@@ -1,0 +1,73 @@
+/* =====================================================================
+   Páginas de apresentação dos projetos (projetos/<slug>.html)
+   Usa as cores e fontes de style.css
+   ===================================================================== */
+.pg-projeto main { padding: 128px 0 72px; }
+.pg-projeto :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.abertura { max-width: 820px; margin-bottom: 2.6rem; }
+.abertura h1 { font-size: clamp(2.3rem, 6vw, 4rem); line-height: 1.05; letter-spacing: -.04em; margin: 1.1rem 0 .8rem; text-wrap: balance; }
+.abertura__frase { font-size: clamp(1.1rem, 2.2vw, 1.35rem); color: var(--text-muted); max-width: 34ch; max-width: 60ch; text-wrap: pretty; }
+.abertura__acoes { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.6rem; }
+.abertura__acoes:not(:has(:not([hidden]))) { display: none; }
+.btn[hidden] { display: none; }
+
+.tela { margin: 0; }
+.tela__abrir { display: block; width: 100%; padding: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--bg-alt); cursor: zoom-in; transition: border-color .25s; }
+.tela__abrir:hover { border-color: var(--border-2); }
+.tela img { display: block; width: 100%; height: auto; }
+.tela figcaption { margin-top: .85rem; font-size: .92rem; color: var(--text-muted); }
+.tela figcaption strong { color: var(--text); font-weight: 600; margin-right: .3rem; }
+.tela figcaption strong::after { content: "."; }
+.tela--capa .tela__abrir { box-shadow: var(--shadow); }
+.aviso { margin-top: .5rem; font-size: .85rem; color: var(--text-muted); }
+
+.sobre { display: grid; grid-template-columns: 1.5fr 1fr; gap: 4rem; margin-top: 4.5rem; align-items: start; }
+.sobre__texto p { font-size: 1.12rem; line-height: 1.7; margin-bottom: 1.1rem; max-width: 62ch; }
+.sobre__texto p + p { color: var(--text-muted); }
+.fatos div { padding: .85rem 0; border-top: 1px solid var(--border); }
+.fatos dt { font-size: .85rem; color: var(--text-muted); }
+.fatos dd { margin: .1rem 0 0; font-weight: 500; }
+
+.bloco { margin-top: 5.5rem; }
+.bloco h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.03em; line-height: 1.15; margin-bottom: 1.8rem; }
+.bloco h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: .3rem; }
+.bloco > p, .recursos p, .passos p, .equipe p { color: var(--text-muted); }
+
+.recursos { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 2rem 2.6rem; }
+.telas { display: grid; gap: 3.2rem; }
+.telas-celular { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); gap: 2rem; margin-top: 3.2rem; }
+
+.passos { counter-reset: p; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; }
+.passos li { counter-increment: p; border-top: 1px solid var(--border-2); padding-top: 1rem; }
+.passos li::before { content: counter(p); font-family: var(--mono); color: var(--accent); font-size: .95rem; }
+.passos h3 { margin-top: .4rem; }
+
+.tecnologia div { display: grid; grid-template-columns: 200px 1fr; gap: 1.5rem; padding: .95rem 0; border-top: 1px solid var(--border); }
+.tecnologia dt { font-weight: 600; }
+.tecnologia dd { margin: 0; color: var(--text-muted); }
+
+.equipe { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 2rem 2.6rem; }
+.equipe a { font-weight: 600; color: var(--accent); }
+.equipe a:hover { text-decoration: underline; }
+.proximos { margin-top: .6rem; padding-left: 1.1rem; list-style: disc; color: var(--text-muted); display: grid; gap: .35rem; }
+.bloco p + h3 { margin-top: 1.4rem; }
+
+.vizinhos { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 6rem; }
+.vizinhos a { padding: 1.2rem 1.4rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); font-weight: 600; transition: border-color .25s; }
+.vizinhos a:hover { border-color: var(--border-2); }
+.vizinhos span { display: block; font-size: .85rem; font-weight: 400; color: var(--text-muted); }
+.vizinhos a:last-child { text-align: right; }
+
+.ampliar { margin: auto; padding: 0; border: 0; background: transparent; max-width: 96vw; max-height: 94vh; }
+.ampliar::backdrop { background: rgba(5, 7, 12, .92); }
+.ampliar img { display: block; max-width: 96vw; max-height: 94vh; border-radius: 10px; }
+.ampliar__fechar { position: fixed; top: 14px; right: 14px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.3); background: var(--bg); color: var(--text); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+
+@media (max-width: 860px) {
+  .pg-projeto main { padding-top: 104px; }
+  .sobre { grid-template-columns: 1fr; gap: 2rem; margin-top: 3rem; }
+  .bloco { margin-top: 4rem; }
+  .tecnologia div { grid-template-columns: 1fr; gap: .15rem; }
+}
+@media (max-width: 480px) { .telas-celular { gap: .9rem; } .vizinhos { grid-template-columns: 1fr; } .vizinhos a:last-child { text-align: left; } }
