@@ -55,6 +55,8 @@
       status:         STATUS_LABEL[p.status] ? p.status : "in_progress",
       categories:     Array.isArray(p.categories) && p.categories.length ? p.categories : [p.category].filter(Boolean),
       github_url:     p.github_url || null,
+      github_repo:    p.github_repo || null,   // repositório vitrine: o botão aparece quando ele existir
+      cover_image:    p.cover_image || null,
       live_url:       p.live_url || null,
       is_featured:    Boolean(p.is_featured),
       featured_order: Number.isFinite(+p.featured_order) ? +p.featured_order : 999,
@@ -67,7 +69,7 @@
      TEMPLATE DO CARD
      ------------------------------------------------------------------ */
   const ICON_IMPACT = `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-  const ICON_EXT    = `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  const ICON_VER    = `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   const ICON_GH     = `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>`;
 
   function actionButton(url, label, icon, primary) {
@@ -79,6 +81,25 @@
     }
     // Link ainda não definido → botão visível mas desabilitado (layout não muda)
     return `<span class="${cls}" aria-disabled="true" title="Em breve">${icon}${label}</span>`;
+  }
+
+  /* Vitrine no GitHub: visível se já existe; senão espera a conferência em revealRepos() */
+  function githubButton(p) {
+    if (isRealUrl(p.github_url)) return actionButton(p.github_url, "GitHub", ICON_GH, false);
+    return p.github_repo
+      ? `<a class="btn btn--sm btn--ghost" data-repo="${esc(p.github_repo)}" target="_blank" rel="noopener" hidden>${ICON_GH}GitHub</a>` : "";
+  }
+
+  async function revealRepos() {
+    try {
+      const res = await fetch("https://api.github.com/users/LucasPacifico0/repos?per_page=100");
+      if (!res.ok) return;
+      const urls = new Map((await res.json()).map((r) => [r.name.toLowerCase(), r.html_url]));
+      $$("[data-repo]").forEach((a) => {
+        const url = urls.get(a.dataset.repo.toLowerCase());
+        if (url) { a.href = url; a.hidden = false; }
+      });
+    } catch { /* sem internet ou limite da API: o card continua funcionando sem o botão */ }
   }
 
   function cardTemplate(p, index) {
@@ -101,13 +122,14 @@
 
     const side = `${impact}${metrics}${stack}
       <div class="project__actions">
-        ${actionButton(p.live_url, "Ver Projeto", ICON_EXT, true)}
-        ${actionButton(p.github_url, "Repositório GitHub", ICON_GH, false)}
+        ${actionButton(p.live_url, "Ver projeto", ICON_VER, true)}
+        ${githubButton(p)}
       </div>`;
 
     return `
       <article class="project glass ${p.is_featured ? "project--featured" : ""}"
                data-categories="${esc(p.categories.join(" "))}" id="projeto-${esc(p.slug)}">
+        ${p.cover_image ? `<a class="project__cover" href="${esc(p.live_url)}" tabindex="-1" aria-hidden="true"><img src="${esc(p.cover_image)}" alt="" width="1440" height="900" loading="lazy"></a>` : ""}
         <div class="project__top">
           <span class="project__index">${String(index + 1).padStart(2, "0")} / ${esc(p.slug)}</span>
           <div class="badges-row">
@@ -200,6 +222,7 @@
       grid.innerHTML = list.map(cardTemplate).join("");
       setupFilters(list);
       setupSpotlight();
+      revealRepos();
 
       // Números do hero vêm dos dados — nunca ficam desatualizados
       $("[data-count-projects]").textContent = list.length;
