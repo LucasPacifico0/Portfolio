@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Garmin + Claude | Lucas Pacífico</title>
+  <meta name="description" content="Meus treinos e minha recuperação na tela do Mac, atualizados sozinhos." />
+  <meta name="theme-color" content="#0A0D14" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <meta property="og:title" content="Painel Garmin + Claude | Lucas Pacífico" />
+  <meta property="og:description" content="Meus treinos e minha recuperação na tela do Mac, atualizados sozinhos." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://lucaspacifico0.github.io/Portfolio/projetos/painel-garmin.html" />
+  <meta property="og:image" content="https://lucaspacifico0.github.io/Portfolio/projetos/imagens/painel-garmin-hoje.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/projeto.css" />
+</head>
+<body class="pg-projeto">
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="nav is-scrolled">
+    <div class="container nav__inner">
+      <a href="../index.html" class="nav__logo" aria-label="Início"><span class="nav__logo-mark">LP</span><span class="nav__logo-dot">.</span>dev</a>
+      <a href="../index.html#projetos" class="btn btn--sm btn--ghost">Todos os projetos</a>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <article>
+      <header class="abertura">
+        <span class="status status--active">Ativo</span>
+        <h1>Painel Garmin + Claude</h1>
+        <p class="abertura__frase">Meus treinos e minha recuperação na tela do Mac, atualizados sozinhos.</p>
+        <div class="abertura__acoes"><a class="btn btn--ghost" data-repo="Vitrine-Painel-Garmin-Claude" target="_blank" rel="noopener" hidden>Vitrine no GitHub</a></div>
+      </header>
+      <figure class="tela tela--capa">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Hoje"><img src="imagens/painel-garmin-hoje.webp" width="1600" height="1000" alt="Hoje. Energia do dia, sono, prontidão e a fadiga de cada músculo no corpo em 3D." fetchpriority="high"></button>
+            <figcaption><strong>Hoje</strong> Energia do dia, sono, prontidão e a fadiga de cada músculo no corpo em 3D.</figcaption>
+          </figure>
+      <p class="aviso">As telas usam dados fictícios. A fadiga muscular é uma estimativa, não uma medida médica. Projeto pessoal, sem vínculo com a Garmin ou a Anthropic.</p>
+
+      <section class="sobre" aria-label="Sobre o projeto">
+        <div class="sobre__texto"><p>O relógio coleta muita coisa, mas a resposta fica espalhada em várias telas do celular. Eu queria abrir o computador e entender o dia de uma vez.</p><p>Por isso criei um widget que fica na mesa do Mac, busca os dados do Garmin sozinho e junta tudo em um painel: como estou hoje, quanto treinei e como venho evoluindo.</p></div>
+        <dl class="fatos"><div><dt>Papel</dt><dd>Projeto pessoal, criado com o Claude</dd></div><div><dt>Onde roda</dt><dd>Widget nativo no macOS</dd></div><div><dt>Atualização</dt><dd>A cada 15 minutos</dd></div><div><dt>Situação</dt><dd>Em uso</dd></div></dl>
+      </section>
+
+      <section class="bloco" aria-labelledby="recursos">
+        <h2 id="recursos">O que ele faz</h2>
+        <ul class="recursos"><li><h3>Como estou hoje</h3><p>Energia, sono, variabilidade cardíaca, prontidão e carga da semana no topo da tela.</p></li><li><h3>Corpo em 3D</h3><p>Um modelo que gira e pinta cada músculo conforme a fadiga estimada dos últimos treinos.</p></li><li><h3>Ficha pelo Claude</h3><p>Mando o treino de musculação na conversa, e ele aparece no widget em segundos. Se o Mac estiver desligado, entra quando ligar.</p></li><li><h3>Volume e zonas</h3><p>Horas por semana, tipo de treino e tempo em cada zona de frequência cardíaca.</p></li><li><h3>Constância</h3><p>Um ano de treinos em um mapa de calor, com as conexões entre os esportes.</p></li><li><h3>Calendário</h3><p>Cada treino no seu dia, com cor por modalidade.</p></li></ul>
+      </section>
+
+      <section class="bloco" aria-labelledby="telas">
+        <h2 id="telas">Telas</h2>
+        <div class="telas"><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Volume e zonas"><img src="imagens/painel-garmin-volume.webp" width="1600" height="1000" alt="Volume e zonas. Doze semanas de treino, duração média e intensidade." loading="lazy"></button>
+            <figcaption><strong>Volume e zonas</strong> Doze semanas de treino, duração média e intensidade.</figcaption>
+          </figure><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Constância e conexões"><img src="imagens/painel-garmin-constancia.webp" width="1600" height="1000" alt="Constância e conexões. O ano inteiro de treinos e como as modalidades se relacionam." loading="lazy"></button>
+            <figcaption><strong>Constância e conexões</strong> O ano inteiro de treinos e como as modalidades se relacionam.</figcaption>
+          </figure><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Desempenho"><img src="imagens/painel-garmin-desempenho.webp" width="1600" height="1000" alt="Desempenho. Ritmo na corrida, eficiência aeróbica e séries por músculo." loading="lazy"></button>
+            <figcaption><strong>Desempenho</strong> Ritmo na corrida, eficiência aeróbica e séries por músculo.</figcaption>
+          </figure><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Calendário"><img src="imagens/painel-garmin-calendario.webp" width="1600" height="1000" alt="Calendário. O mês de treinos, dia a dia." loading="lazy"></button>
+            <figcaption><strong>Calendário</strong> O mês de treinos, dia a dia.</figcaption>
+          </figure></div>
+      </section>
+
+      <section class="bloco" aria-labelledby="como">
+        <h2 id="como">Como funciona</h2>
+        <ol class="passos"><li><h3>O relógio registra</h3><p>Treinos, sono e recuperação vão para a conta do Garmin.</p></li><li><h3>O coletor busca</h3><p>Um programa em Python lê os dados novos a cada 15 minutos e guarda no próprio Mac.</p></li><li><h3>O Claude completa</h3><p>A ficha de musculação enviada em conversa entra junto com os dados do relógio.</p></li><li><h3>O widget mostra</h3><p>O painel se atualiza sozinho, sem abrir aplicativo nenhum.</p></li></ol>
+      </section>
+
+      <section class="bloco" aria-labelledby="tecnologia">
+        <h2 id="tecnologia">Tecnologia</h2>
+        <dl class="tecnologia"><div><dt>Coleta</dt><dd>Python</dd></div><div><dt>Painel</dt><dd>HTML, JavaScript e WebGL para o corpo em 3D</dd></div><div><dt>Widget</dt><dd>Janela nativa do macOS, aberta no login</dd></div><div><dt>Assistente</dt><dd>Claude, para registrar treinos em conversa</dd></div><div><dt>Privacidade</dt><dd>A senha não fica salva e os dados ficam no computador</dd></div></dl>
+      </section>
+
+
+      <section class="bloco" aria-labelledby="situacao">
+        <h2 id="situacao">Situação atual</h2>
+        <p>Em uso no dia a dia.</p>
+      </section>
+    </article>
+
+    <nav class="vizinhos" aria-label="Outros projetos">
+      <a href="revizai.html" rel="prev"><span>Anterior</span>RevizAI</a>
+      <a href="jarvis.html" rel="next"><span>Próximo</span>Jarvis</a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Lucas Pacífico</p>
+      <a href="../index.html#contato">Entrar em contato</a>
+    </div>
+  </footer>
+
+  <dialog class="ampliar" aria-label="Imagem ampliada"><button type="button" class="ampliar__fechar" aria-label="Fechar">×</button><img alt=""></dialog>
+  <script src="../js/projeto.js" defer></script>
+</body>
+</html>

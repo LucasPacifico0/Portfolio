@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radar de Estágios | Lucas Pacífico</title>
+  <meta name="description" content="Vagas de estágio em tecnologia reunidas em um só painel." />
+  <meta name="theme-color" content="#0A0D14" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <meta property="og:title" content="Radar de Estágios | Lucas Pacífico" />
+  <meta property="og:description" content="Vagas de estágio em tecnologia reunidas em um só painel." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://lucaspacifico0.github.io/Portfolio/projetos/radar-estagios.html" />
+  <meta property="og:image" content="https://lucaspacifico0.github.io/Portfolio/projetos/imagens/radar-estagios-feed.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/projeto.css" />
+</head>
+<body class="pg-projeto">
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="nav is-scrolled">
+    <div class="container nav__inner">
+      <a href="../index.html" class="nav__logo" aria-label="Início"><span class="nav__logo-mark">LP</span><span class="nav__logo-dot">.</span>dev</a>
+      <a href="../index.html#projetos" class="btn btn--sm btn--ghost">Todos os projetos</a>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <article>
+      <header class="abertura">
+        <span class="status status--mvp">MVP</span>
+        <h1>Radar de Estágios</h1>
+        <p class="abertura__frase">Vagas de estágio em tecnologia reunidas em um só painel.</p>
+        <div class="abertura__acoes"><a class="btn btn--ghost" data-repo="Vitrine-Radar-de-Estagios" target="_blank" rel="noopener" hidden>Vitrine no GitHub</a></div>
+      </header>
+      <figure class="tela tela--capa">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Painel de vagas"><img src="imagens/radar-estagios-feed.webp" width="1600" height="1000" alt="Painel de vagas. Total de vagas, novas nas últimas 24 horas e a lista mais recente." fetchpriority="high"></button>
+            <figcaption><strong>Painel de vagas</strong> Total de vagas, novas nas últimas 24 horas e a lista mais recente.</figcaption>
+          </figure>
+      <p class="aviso">As vagas e as empresas das telas são fictícias.</p>
+
+      <section class="sobre" aria-label="Sobre o projeto">
+        <div class="sobre__texto"><p>Procurar estágio é abrir os mesmos sites todos os dias e reler as mesmas vagas. Resolvi automatizar essa parte.</p><p>O Radar busca as vagas, limpa os dados, tira as repetidas e mostra só o que importa, com as mais novas no topo.</p></div>
+        <dl class="fatos"><div><dt>Papel</dt><dd>Criador: dados, servidor e interface</dd></div><div><dt>Fontes</dt><dd>Gupy e ProgramaThor</dd></div><div><dt>Coleta</dt><dd>Programada a cada 6 horas</dd></div><div><dt>Situação</dt><dd>MVP</dd></div></dl>
+      </section>
+
+      <section class="bloco" aria-labelledby="recursos">
+        <h2 id="recursos">O que ele faz</h2>
+        <ul class="recursos"><li><h3>Coleta programada</h3><p>Os robôs rodam sozinhos em horários definidos.</p></li><li><h3>Sem repetição</h3><p>A mesma vaga publicada em dois lugares aparece uma vez só.</p></li><li><h3>Filtro inteligente</h3><p>Separa estágio de verdade de vaga júnior ou de outra área.</p></li><li><h3>Aderência ao perfil</h3><p>Cada vaga recebe uma nota conforme as tecnologias pedidas.</p></li><li><h3>Busca rápida</h3><p>Filtros por modalidade, área, empresa e tecnologia.</p></li><li><h3>Vagas encerradas</h3><p>O que sai do ar deixa de aparecer no painel.</p></li></ul>
+      </section>
+
+      <section class="bloco" aria-labelledby="telas">
+        <h2 id="telas">Telas</h2>
+        <div class="telas"><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Filtro por modalidade"><img src="imagens/radar-estagios-filtros.webp" width="1600" height="1000" alt="Filtro por modalidade. Só as vagas remotas, com a nota de aderência em cada cartão." loading="lazy"></button>
+            <figcaption><strong>Filtro por modalidade</strong> Só as vagas remotas, com a nota de aderência em cada cartão.</figcaption>
+          </figure></div>
+      </section>
+
+      <section class="bloco" aria-labelledby="como">
+        <h2 id="como">Como funciona</h2>
+        <ol class="passos"><li><h3>Buscar</h3><p>Os robôs leem os sites de vagas.</p></li><li><h3>Limpar</h3><p>Os dados são padronizados e as repetidas saem.</p></li><li><h3>Classificar</h3><p>Cada vaga recebe área, modalidade e nota.</p></li><li><h3>Mostrar</h3><p>O painel consulta o banco e exibe as novas primeiro.</p></li></ol>
+      </section>
+
+      <section class="bloco" aria-labelledby="tecnologia">
+        <h2 id="tecnologia">Tecnologia</h2>
+        <dl class="tecnologia"><div><dt>Coleta</dt><dd>Python</dd></div><div><dt>Servidor</dt><dd>FastAPI</dd></div><div><dt>Banco de dados</dt><dd>MySQL</dd></div><div><dt>Interface</dt><dd>HTML, Tailwind CSS e JavaScript</dd></div></dl>
+      </section>
+
+
+      <section class="bloco" aria-labelledby="situacao">
+        <h2 id="situacao">Situação atual</h2>
+        <p>MVP, com a interface funcionando em modo de demonstração.</p><h3>Próximos passos</h3><ul class="proximos"><li>Validar a coleta nos sites por algumas semanas</li><li>Avisar quando surgir uma vaga com nota alta</li></ul>
+      </section>
+    </article>
+
+    <nav class="vizinhos" aria-label="Outros projetos">
+      <a href="everynutri.html" rel="prev"><span>Anterior</span>EveryNutri</a>
+      <a href="clinica-dra-gabriela.html" rel="next"><span>Próximo</span>Clínica Dra. Gabriela Medeiros</a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Lucas Pacífico</p>
+      <a href="../index.html#contato">Entrar em contato</a>
+    </div>
+  </footer>
+
+  <dialog class="ampliar" aria-label="Imagem ampliada"><button type="button" class="ampliar__fechar" aria-label="Fechar">×</button><img alt=""></dialog>
+  <script src="../js/projeto.js" defer></script>
+</body>
+</html>

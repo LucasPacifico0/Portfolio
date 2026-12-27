@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RevizAI | Lucas Pacífico</title>
+  <meta name="description" content="Inteligência de estudos feita só para o ENEM." />
+  <meta name="theme-color" content="#0A0D14" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <meta property="og:title" content="RevizAI | Lucas Pacífico" />
+  <meta property="og:description" content="Inteligência de estudos feita só para o ENEM." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://lucaspacifico0.github.io/Portfolio/projetos/revizai.html" />
+  <meta property="og:image" content="https://lucaspacifico0.github.io/Portfolio/projetos/imagens/revizai-painel.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/projeto.css" />
+</head>
+<body class="pg-projeto">
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="nav is-scrolled">
+    <div class="container nav__inner">
+      <a href="../index.html" class="nav__logo" aria-label="Início"><span class="nav__logo-mark">LP</span><span class="nav__logo-dot">.</span>dev</a>
+      <a href="../index.html#projetos" class="btn btn--sm btn--ghost">Todos os projetos</a>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <article>
+      <header class="abertura">
+        <span class="status status--in_progress">Em andamento</span>
+        <h1>RevizAI</h1>
+        <p class="abertura__frase">Inteligência de estudos feita só para o ENEM.</p>
+        <div class="abertura__acoes"><a class="btn btn--ghost" data-repo="Vitrine-RevizAI" target="_blank" rel="noopener" hidden>Vitrine no GitHub</a></div>
+      </header>
+      <figure class="tela tela--capa">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Painel do dia"><img src="imagens/revizai-painel.webp" width="1600" height="1000" alt="Painel do dia. Plano, cansaço agora e sequência de estudos na mesma tela." fetchpriority="high"></button>
+            <figcaption><strong>Painel do dia</strong> Plano, cansaço agora e sequência de estudos na mesma tela.</figcaption>
+          </figure>
+      <p class="aviso">As telas usam uma estudante e números fictícios.</p>
+
+      <section class="sobre" aria-label="Sobre o projeto">
+        <div class="sobre__texto"><p>Cronograma pronto trata todo estudante igual. Só que cada um erra coisas diferentes e nem todo dia rende do mesmo jeito.</p><p>O RevizAI cruza três informações para montar o plano do dia: o que mais cai no ENEM, o que a pessoa mais erra e quanta energia ela tem agora. O foco é quem disputa vagas concorridas, como Medicina e Computação.</p></div>
+        <dl class="fatos"><div><dt>Papel</dt><dd>Criador: produto, dados, IA e interface</dd></div><div><dt>Público</dt><dd>Vestibulandos do ENEM</dd></div><div><dt>Testes</dt><dd>40 testes automáticos</dd></div><div><dt>Situação</dt><dd>Em desenvolvimento</dd></div></dl>
+      </section>
+
+      <section class="bloco" aria-labelledby="recursos">
+        <h2 id="recursos">O que ele faz</h2>
+        <ul class="recursos"><li><h3>Plano do dia ajustado</h3><p>O assunto mais difícil entra no horário de mais energia, e a ordem muda quando o cansaço sobe.</p></li><li><h3>Previsão por assunto</h3><p>Um mapa de calor mostra a chance de cada tema aparecer, sempre com margem de erro.</p></li><li><h3>Modo Foco</h3><p>Uma questão por vez, sem menu nem distração, com pausas no ritmo Pomodoro.</p></li><li><h3>Check-in e check-out</h3><p>O estudante informa como está, ou usa o relógio. No fim do dia, registra a causa dos erros.</p></li><li><h3>Relatórios em PDF</h3><p>Desempenho, energia e evolução em um documento para guardar ou mostrar ao professor.</p></li><li><h3>Privacidade</h3><p>Dados de saúde só com consentimento, e nenhuma promessa de aprovação.</p></li></ul>
+      </section>
+
+      <section class="bloco" aria-labelledby="telas">
+        <h2 id="telas">Telas</h2>
+        <div class="telas"><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Desempenho e previsão"><img src="imagens/revizai-previsao.webp" width="1600" height="1000" alt="Desempenho e previsão. Acertos por matéria, horário de melhor rendimento e assuntos com maior chance de cair." loading="lazy"></button>
+            <figcaption><strong>Desempenho e previsão</strong> Acertos por matéria, horário de melhor rendimento e assuntos com maior chance de cair.</figcaption>
+          </figure><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Modo Foco"><img src="imagens/revizai-modo-foco.webp" width="1600" height="1000" alt="Modo Foco. Só a questão e o tempo." loading="lazy"></button>
+            <figcaption><strong>Modo Foco</strong> Só a questão e o tempo.</figcaption>
+          </figure><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Tema escuro"><img src="imagens/revizai-escuro.webp" width="1600" height="1000" alt="Tema escuro. Para estudar à noite sem cansar a vista." loading="lazy"></button>
+            <figcaption><strong>Tema escuro</strong> Para estudar à noite sem cansar a vista.</figcaption>
+          </figure><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Planos"><img src="imagens/revizai-planos.webp" width="1600" height="1000" alt="Planos. Gratuito, Básico e Premium." loading="lazy"></button>
+            <figcaption><strong>Planos</strong> Gratuito, Básico e Premium.</figcaption>
+          </figure></div>
+      </section>
+
+      <section class="bloco" aria-labelledby="como">
+        <h2 id="como">Como funciona</h2>
+        <ol class="passos"><li><h3>Entender a prova</h3><p>Um modelo de linguagem separa as questões por matéria e assunto.</p></li><li><h3>Entender o estudante</h3><p>O sistema junta acertos, erros, horários e o nível de energia.</p></li><li><h3>Prever</h3><p>Um modelo estatístico estima a chance de cada assunto, com intervalo de confiança.</p></li><li><h3>Agir</h3><p>O plano do dia é montado e se ajusta conforme o estudo avança.</p></li></ol>
+      </section>
+
+      <section class="bloco" aria-labelledby="tecnologia">
+        <h2 id="tecnologia">Tecnologia</h2>
+        <dl class="tecnologia"><div><dt>Inteligência</dt><dd>Classificação de texto (TF-IDF com Naive Bayes) e Random Forest para a previsão</dd></div><div><dt>Servidor</dt><dd>Python com FastAPI</dd></div><div><dt>Banco de dados</dt><dd>MySQL em modelo estrela, pronto para análise</dd></div><div><dt>Interface</dt><dd>HTML, Tailwind CSS, JavaScript e Chart.js</dd></div><div><dt>Análise</dt><dd>Power BI</dd></div><div><dt>Acessibilidade</dt><dd>Nota 100 no Lighthouse</dd></div></dl>
+      </section>
+
+
+      <section class="bloco" aria-labelledby="situacao">
+        <h2 id="situacao">Situação atual</h2>
+        <p>Em desenvolvimento. A interface funciona com dados de exemplo.</p><h3>Próximos passos</h3><ul class="proximos"><li>Ligar a interface ao servidor</li><li>Treinar com as provas oficiais do INEP</li><li>Abrir para os primeiros estudantes</li></ul>
+      </section>
+    </article>
+
+    <nav class="vizinhos" aria-label="Outros projetos">
+      <a href="everycapital.html" rel="prev"><span>Anterior</span>EveryCapital</a>
+      <a href="painel-garmin.html" rel="next"><span>Próximo</span>Painel Garmin + Claude</a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Lucas Pacífico</p>
+      <a href="../index.html#contato">Entrar em contato</a>
+    </div>
+  </footer>
+
+  <dialog class="ampliar" aria-label="Imagem ampliada"><button type="button" class="ampliar__fechar" aria-label="Fechar">×</button><img alt=""></dialog>
+  <script src="../js/projeto.js" defer></script>
+</body>
+</html>

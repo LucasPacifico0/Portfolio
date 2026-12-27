@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema de Locadora de Veículos | Lucas Pacífico</title>
+  <meta name="description" content="Sistema de locação de veículos: regras de negócio em Python e painel web interativo." />
+  <meta name="theme-color" content="#0A0D14" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <meta property="og:title" content="Sistema de Locadora de Veículos | Lucas Pacífico" />
+  <meta property="og:description" content="Sistema de locação de veículos: regras de negócio em Python e painel web interativo." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://lucaspacifico0.github.io/Portfolio/projetos/projeto-locadora.html" />
+  <meta property="og:image" content="https://lucaspacifico0.github.io/Portfolio/projetos/imagens/projeto-locadora-painel.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/projeto.css" />
+</head>
+<body class="pg-projeto">
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="nav is-scrolled">
+    <div class="container nav__inner">
+      <a href="../index.html" class="nav__logo" aria-label="Início"><span class="nav__logo-mark">LP</span><span class="nav__logo-dot">.</span>dev</a>
+      <a href="../index.html#projetos" class="btn btn--sm btn--ghost">Todos os projetos</a>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <article>
+      <header class="abertura">
+        <span class="status status--concluded">Concluído</span>
+        <h1>Sistema de Locadora de Veículos</h1>
+        <p class="abertura__frase">Sistema de locação de veículos: regras de negócio em Python e painel web interativo.</p>
+        <div class="abertura__acoes"><a class="btn btn--primary" href="../locadora/">Abrir demonstração</a><a class="btn btn--ghost" data-repo="Vitrine-Locadora-de-Veiculos" target="_blank" rel="noopener" hidden>Vitrine no GitHub</a></div>
+      </header>
+      <figure class="tela tela--capa">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Painel"><img src="imagens/projeto-locadora-painel.webp" width="1600" height="1000" alt="Painel. Receita, locações em andamento e disponibilidade da frota." fetchpriority="high"></button>
+            <figcaption><strong>Painel</strong> Receita, locações em andamento e disponibilidade da frota.</figcaption>
+          </figure>
+      <p class="aviso">Clientes, equipe e placas são fictícios.</p>
+
+      <section class="sobre" aria-label="Sobre o projeto">
+        <div class="sobre__texto"><p>Começou como um sistema de linha de comando em Python, feito para praticar regras de negócio. Depois ganhou uma interface web completa.</p><p>O sistema cuida da frota, dos clientes e da equipe, calcula o valor da locação com seguro e desconto e emite o comprovante.</p></div>
+        <dl class="fatos"><div><dt>Papel</dt><dd>Criador: regras de negócio e interface</dd></div><div><dt>Frota de exemplo</dt><dd>20 carros de 14 modelos</dd></div><div><dt>Interfaces</dt><dd>Linha de comando e web</dd></div><div><dt>Situação</dt><dd>Concluído</dd></div></dl>
+      </section>
+
+      <section class="bloco" aria-labelledby="recursos">
+        <h2 id="recursos">O que ele faz</h2>
+        <ul class="recursos"><li><h3>Cálculo em tempo real</h3><p>O valor muda enquanto o atendente escolhe o carro e os dias.</p></li><li><h3>Desconto progressivo</h3><p>5%, 10% ou 20%, conforme a duração da locação.</p></li><li><h3>Seguro</h3><p>Acréscimo de 25% calculado automaticamente.</p></li><li><h3>Controle da frota</h3><p>Carro alugado sai da lista e volta quando é devolvido.</p></li><li><h3>Comprovante</h3><p>Resumo da locação pronto para copiar.</p></li><li><h3>Relatório</h3><p>Receita, seguros e locações em andamento.</p></li></ul>
+      </section>
+
+      <section class="bloco" aria-labelledby="telas">
+        <h2 id="telas">Telas</h2>
+        <div class="telas"><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Nova locação"><img src="imagens/projeto-locadora-nova-locacao.webp" width="1600" height="1000" alt="Nova locação. Escolha do carro e valor calculado ao lado." loading="lazy"></button>
+            <figcaption><strong>Nova locação</strong> Escolha do carro e valor calculado ao lado.</figcaption>
+          </figure><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Comprovante"><img src="imagens/projeto-locadora-comprovante.webp" width="1600" height="1000" alt="Comprovante. Todos os valores detalhados." loading="lazy"></button>
+            <figcaption><strong>Comprovante</strong> Todos os valores detalhados.</figcaption>
+          </figure><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Frota"><img src="imagens/projeto-locadora-frota.webp" width="1600" height="1000" alt="Frota. Os modelos, as diárias e a situação de cada carro." loading="lazy"></button>
+            <figcaption><strong>Frota</strong> Os modelos, as diárias e a situação de cada carro.</figcaption>
+          </figure><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Relatório"><img src="imagens/projeto-locadora-relatorio.webp" width="1600" height="1000" alt="Relatório. As locações e os totais do período." loading="lazy"></button>
+            <figcaption><strong>Relatório</strong> As locações e os totais do período.</figcaption>
+          </figure></div>
+      </section>
+
+
+      <section class="bloco" aria-labelledby="tecnologia">
+        <h2 id="tecnologia">Tecnologia</h2>
+        <dl class="tecnologia"><div><dt>Regras de negócio</dt><dd>Python</dd></div><div><dt>Interface</dt><dd>HTML, CSS e JavaScript, sem framework</dd></div></dl>
+      </section>
+
+
+      <section class="bloco" aria-labelledby="situacao">
+        <h2 id="situacao">Situação atual</h2>
+        <p>Concluído, com demonstração aberta para testar.</p>
+      </section>
+    </article>
+
+    <nav class="vizinhos" aria-label="Outros projetos">
+      <a href="tonny-cabelos.html" rel="prev"><span>Anterior</span>Tonny Cabelos</a>
+      <a href="everyfounder.html" rel="next"><span>Próximo</span>EveryFounder</a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Lucas Pacífico</p>
+      <a href="../index.html#contato">Entrar em contato</a>
+    </div>
+  </footer>
+
+  <dialog class="ampliar" aria-label="Imagem ampliada"><button type="button" class="ampliar__fechar" aria-label="Fechar">×</button><img alt=""></dialog>
+  <script src="../js/projeto.js" defer></script>
+</body>
+</html>

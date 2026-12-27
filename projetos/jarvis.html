@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jarvis | Lucas Pacífico</title>
+  <meta name="description" content="Assistente de voz em português que roda no próprio computador." />
+  <meta name="theme-color" content="#0A0D14" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <meta property="og:title" content="Jarvis | Lucas Pacífico" />
+  <meta property="og:description" content="Assistente de voz em português que roda no próprio computador." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://lucaspacifico0.github.io/Portfolio/projetos/jarvis.html" />
+  <meta property="og:image" content="https://lucaspacifico0.github.io/Portfolio/projetos/imagens/jarvis-tarde.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/projeto.css" />
+</head>
+<body class="pg-projeto">
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="nav is-scrolled">
+    <div class="container nav__inner">
+      <a href="../index.html" class="nav__logo" aria-label="Início"><span class="nav__logo-mark">LP</span><span class="nav__logo-dot">.</span>dev</a>
+      <a href="../index.html#projetos" class="btn btn--sm btn--ghost">Todos os projetos</a>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <article>
+      <header class="abertura">
+        <span class="status status--active">Ativo</span>
+        <h1>Jarvis</h1>
+        <p class="abertura__frase">Assistente de voz em português que roda no próprio computador.</p>
+        <div class="abertura__acoes"><a class="btn btn--ghost" data-repo="Vitrine-Jarvis" target="_blank" rel="noopener" hidden>Vitrine no GitHub</a></div>
+      </header>
+      <figure class="tela tela--capa">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Respondendo"><img src="imagens/jarvis-tarde.webp" width="1600" height="1000" alt="Respondendo. A esfera reage à fala enquanto o painel mostra tarefas, agenda e treinos." fetchpriority="high"></button>
+            <figcaption><strong>Respondendo</strong> A esfera reage à fala enquanto o painel mostra tarefas, agenda e treinos.</figcaption>
+          </figure>
+      <p class="aviso">As telas usam dados fictícios.</p>
+
+      <section class="sobre" aria-label="Sobre o projeto">
+        <div class="sobre__texto"><p>A ideia começou com uma pergunta simples: dá para usar o computador falando, em português, sem pagar assinatura e sem mandar a minha voz para um servidor?</p><p>O Jarvis é a resposta. Ele fica ligado em segundo plano, escuta quando é chamado, faz o que foi pedido e responde em voz alta.</p></div>
+        <dl class="fatos"><div><dt>Papel</dt><dd>Projeto pessoal, criado com o Claude</dd></div><div><dt>Onde roda</dt><dd>Mac e Windows</dd></div><div><dt>Privacidade</dt><dd>O áudio não é gravado nem enviado</dd></div><div><dt>Situação</dt><dd>Em uso no Mac, em evolução</dd></div></dl>
+      </section>
+
+      <section class="bloco" aria-labelledby="recursos">
+        <h2 id="recursos">O que ele faz</h2>
+        <ul class="recursos"><li><h3>Abre tudo por voz</h3><p>Projetos, sites e os aplicativos instalados na máquina.</p></li><li><h3>Mãos livres</h3><p>Digita por ditado, clica, rola a página e troca de janela.</p></li><li><h3>Resumo do dia</h3><p>Às 7h, conta em voz alta o que tem na agenda, nas tarefas e nos treinos.</p></li><li><h3>Tarefas, lembretes e foco</h3><p>Anota, lembra na hora certa e controla blocos de concentração.</p></li><li><h3>Agenda e e-mail</h3><p>Leitura opcional, sem permissão para apagar ou enviar nada.</p></li><li><h3>Painel que reage</h3><p>Uma esfera em 3D se move com a voz, e um anel de 24 horas mostra o dia.</p></li></ul>
+      </section>
+
+      <section class="bloco" aria-labelledby="telas">
+        <h2 id="telas">Telas</h2>
+        <div class="telas"><figure class="tela ">
+            <button type="button" class="tela__abrir" aria-label="Ampliar: Ouvindo, de manhã"><img src="imagens/jarvis-manha.webp" width="1600" height="1000" alt="Ouvindo, de manhã. O começo do dia, com o resumo pronto para ser lido em voz alta." loading="lazy"></button>
+            <figcaption><strong>Ouvindo, de manhã</strong> O começo do dia, com o resumo pronto para ser lido em voz alta.</figcaption>
+          </figure></div>
+      </section>
+
+      <section class="bloco" aria-labelledby="como">
+        <h2 id="como">Como funciona</h2>
+        <ol class="passos"><li><h3>Ouvir</h3><p>O microfone só vira comando depois que o Jarvis é chamado.</p></li><li><h3>Entender</h3><p>A fala vira texto e a inteligência local descobre a intenção.</p></li><li><h3>Fazer</h3><p>O pedido vira uma ação no computador, dentro de uma lista do que é permitido.</p></li><li><h3>Responder</h3><p>O Jarvis confirma em voz alta e atualiza o painel.</p></li></ol>
+      </section>
+
+      <section class="bloco" aria-labelledby="tecnologia">
+        <h2 id="tecnologia">Tecnologia</h2>
+        <dl class="tecnologia"><div><dt>Escuta</dt><dd>Whisper, rodando no computador</dd></div><div><dt>Voz</dt><dd>Kokoro, em português</dd></div><div><dt>Inteligência</dt><dd>Modelos locais com Ollama</dd></div><div><dt>Dados</dt><dd>SQLite, no próprio computador</dd></div><div><dt>Painel</dt><dd>HTML, JavaScript e 3D</dd></div></dl>
+      </section>
+
+
+      <section class="bloco" aria-labelledby="situacao">
+        <h2 id="situacao">Situação atual</h2>
+        <p>Em uso no Mac e em evolução constante.</p>
+      </section>
+    </article>
+
+    <nav class="vizinhos" aria-label="Outros projetos">
+      <a href="painel-garmin.html" rel="prev"><span>Anterior</span>Painel Garmin + Claude</a>
+      <a href="everynutri.html" rel="next"><span>Próximo</span>EveryNutri</a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Lucas Pacífico</p>
+      <a href="../index.html#contato">Entrar em contato</a>
+    </div>
+  </footer>
+
+  <dialog class="ampliar" aria-label="Imagem ampliada"><button type="button" class="ampliar__fechar" aria-label="Fechar">×</button><img alt=""></dialog>
+  <script src="../js/projeto.js" defer></script>
+</body>
+</html>
