@@ -251,21 +251,13 @@ VALUES
    NULL, 'Vitrine-Clinica-Dra-Gabriela', 'projetos/clinica-dra-gabriela.html',
    'projetos/imagens/clinica-dra-gabriela-ilustracao.webp', FALSE, 8),
 
-  ('tonny-cabelos', 'Tonny Cabelos',
-   'Landing page comercial focada em agendamentos.',
-   'Landing page para salão de beleza estruturada para conversão: proposta de valor no topo, prova social, serviços e CTA de agendamento sempre visível.',
-   'Página desenhada com um único objetivo: transformar visita em horário marcado.',
-   'concluded', 'client_work',
-   NULL, 'Vitrine-Tonny-Cabelos', 'projetos/tonny-cabelos.html',
-   'projetos/imagens/tonny-cabelos-ilustracao.webp', FALSE, 9),
-
   ('projeto-locadora', 'Sistema de Locadora de Veículos',
    'Sistema de locação de veículos: regras de negócio em Python e painel web interativo.',
    'Começou como sistema em linha de comando em Python (cadastro de veículos, clientes e colaboradores, controle de estoque, seguro de 25% e desconto progressivo de 5%, 10% e 20%) e ganhou um front-end web com painel, simulação de valor em tempo real, comprovante, devolução e relatório financeiro.',
    'Precificação automatizada: do pedido ao comprovante sem nenhuma conta manual.',
    'concluded', 'database',
    NULL, 'Vitrine-Locadora-de-Veiculos', 'projetos/projeto-locadora.html',
-   'projetos/imagens/projeto-locadora-painel.webp', FALSE, 10);
+   'projetos/imagens/projeto-locadora-painel.webp', FALSE, 9);
 
 INSERT INTO project_categories (project_id, category)
 SELECT p.id, c.category FROM projects p JOIN (
@@ -286,8 +278,6 @@ SELECT p.id, c.category FROM projects p JOIN (
   SELECT 'radar-estagios', 'web_dev' UNION ALL
   SELECT 'clinica-dra-gabriela', 'client_work' UNION ALL
   SELECT 'clinica-dra-gabriela', 'web_dev' UNION ALL
-  SELECT 'tonny-cabelos', 'client_work' UNION ALL
-  SELECT 'tonny-cabelos', 'web_dev' UNION ALL
   SELECT 'projeto-locadora', 'database' UNION ALL
   SELECT 'projeto-locadora', 'web_dev'
 ) c ON c.slug = p.slug;
@@ -341,10 +331,6 @@ SELECT p.id, t.id, s.ord FROM (
   SELECT 'clinica-dra-gabriela', 'Vite', 2 UNION ALL
   SELECT 'clinica-dra-gabriela', 'Tailwind CSS', 3 UNION ALL
   SELECT 'clinica-dra-gabriela', 'JavaScript', 4 UNION ALL
-  SELECT 'tonny-cabelos', 'HTML5', 1 UNION ALL
-  SELECT 'tonny-cabelos', 'CSS3', 2 UNION ALL
-  SELECT 'tonny-cabelos', 'JavaScript', 3 UNION ALL
-  SELECT 'tonny-cabelos', 'SEO', 4 UNION ALL
   SELECT 'projeto-locadora', 'Python', 1 UNION ALL
   SELECT 'projeto-locadora', 'JavaScript', 2 UNION ALL
   SELECT 'projeto-locadora', 'HTML5', 3 UNION ALL
@@ -374,8 +360,6 @@ SELECT p.id, m.label, m.value, m.unit, m.metric_type, m.ord FROM (
   SELECT 'radar-estagios', 'Testes automáticos', '10', NULL, 'technical', 2 UNION ALL
   SELECT 'clinica-dra-gabriela', 'Cliente', 'Área médica', NULL, 'business', 1 UNION ALL
   SELECT 'clinica-dra-gabriela', 'Layout', 'Responsivo', NULL, 'technical', 2 UNION ALL
-  SELECT 'tonny-cabelos', 'Objetivo', 'Agendamento', NULL, 'business', 1 UNION ALL
-  SELECT 'tonny-cabelos', 'CTA', 'Sempre visível', NULL, 'technical', 2 UNION ALL
   SELECT 'projeto-locadora', 'Desconto progressivo', 'até 20', '%', 'business', 1 UNION ALL
   SELECT 'projeto-locadora', 'Interfaces', 'CLI + Web', NULL, 'technical', 2
 ) m
