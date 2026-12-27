@@ -14,8 +14,8 @@
         "Micro e pequenas empresas"
       ],
       [
-        "Clientes",
-        "Clínica Dra. Gabriela Medeiros e Tonny Cabelos"
+        "Cliente",
+        "Clínica Dra. Gabriela Medeiros"
       ],
       [
         "Situação",
@@ -84,7 +84,7 @@
         "Layout responsivo, SEO e contraste no padrão WCAG AA"
       ]
     ],
-    "estado": "Projeto ativo, com dois clientes atendidos.",
+    "estado": "Projeto ativo, com clientes atendidos.",
     "proximos": [],
     "aviso": "As telas mostram uma empresa fictícia (Nuvem Labs) no simulador."
   },
@@ -881,73 +881,6 @@
       ]
     ],
     "estado": "Concluído e aprovado pela cliente.",
-    "proximos": [],
-    "aviso": ""
-  },
-  "tonny-cabelos": {
-    "intro": [
-      "Página comercial para um salão de beleza, feita com um único objetivo: transformar a visita em horário marcado.",
-      "Cada parte da página leva à próxima: o que o salão oferece, por que confiar e como agendar."
-    ],
-    "fatos": [
-      [
-        "Papel",
-        "Design e desenvolvimento, pela EveryFounder"
-      ],
-      [
-        "Cliente",
-        "Tonny Cabelos"
-      ],
-      [
-        "Objetivo",
-        "Agendamento"
-      ],
-      [
-        "Situação",
-        "Concluído"
-      ]
-    ],
-    "recursos": [
-      [
-        "Proposta no topo",
-        "Quem chega entende o serviço em poucos segundos."
-      ],
-      [
-        "Serviços",
-        "Lista clara do que o salão faz."
-      ],
-      [
-        "Prova social",
-        "A confiança vem antes do convite para agendar."
-      ],
-      [
-        "Botão sempre visível",
-        "O agendamento está a um toque em qualquer ponto da página."
-      ]
-    ],
-    "telas": [
-      [
-        "ilustracao",
-        "Ilustração do projeto",
-        "Representação do layout. Não é uma captura do site publicado."
-      ]
-    ],
-    "passos": [],
-    "tecnologia": [
-      [
-        "Interface",
-        "HTML, CSS e JavaScript"
-      ],
-      [
-        "Busca",
-        "SEO"
-      ],
-      [
-        "Layout",
-        "Responsivo"
-      ]
-    ],
-    "estado": "Concluído.",
     "proximos": [],
     "aviso": ""
   },

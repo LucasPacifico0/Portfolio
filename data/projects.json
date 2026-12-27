@@ -483,57 +483,6 @@
       "github_repo": "Vitrine-Clinica-Dra-Gabriela"
     },
     {
-      "slug": "tonny-cabelos",
-      "title": "Tonny Cabelos",
-      "tagline": "Landing page comercial focada em agendamentos.",
-      "summary": "Landing page para salão de beleza estruturada para conversão: proposta de valor no topo, prova social, serviços e CTA de agendamento sempre visível.",
-      "impact": "Página desenhada com um único objetivo: transformar visita em horário marcado.",
-      "status": "concluded",
-      "category": "client_work",
-      "categories": [
-        "client_work",
-        "web_dev"
-      ],
-      "github_url": null,
-      "live_url": "projetos/tonny-cabelos.html",
-      "cover_image": "projetos/imagens/tonny-cabelos-ilustracao.webp",
-      "is_featured": false,
-      "featured_order": 9,
-      "stack": [
-        {
-          "name": "HTML5",
-          "highlight": false
-        },
-        {
-          "name": "CSS3",
-          "highlight": false
-        },
-        {
-          "name": "JavaScript",
-          "highlight": true
-        },
-        {
-          "name": "SEO",
-          "highlight": false
-        }
-      ],
-      "metrics": [
-        {
-          "label": "Objetivo",
-          "value": "Agendamento",
-          "unit": null,
-          "type": "business"
-        },
-        {
-          "label": "CTA",
-          "value": "Sempre visível",
-          "unit": null,
-          "type": "technical"
-        }
-      ],
-      "github_repo": "Vitrine-Tonny-Cabelos"
-    },
-    {
       "slug": "projeto-locadora",
       "title": "Sistema de Locadora de Veículos",
       "tagline": "Sistema de locação de veículos: regras de negócio em Python e painel web interativo.",
@@ -549,7 +498,7 @@
       "live_url": "projetos/projeto-locadora.html",
       "cover_image": "projetos/imagens/projeto-locadora-painel.webp",
       "is_featured": false,
-      "featured_order": 10,
+      "featured_order": 9,
       "stack": [
         {
           "name": "Python",
