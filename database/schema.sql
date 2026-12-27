@@ -43,7 +43,8 @@ CREATE TABLE projects (
   category         ENUM('ai_data','database','web_dev','saas','client_work')
                                     NOT NULL,                 -- categoria PRINCIPAL
   github_url       VARCHAR(255)     NULL,
-  live_url         VARCHAR(255)     NULL,
+  github_repo      VARCHAR(120)     NULL,                     -- nome do repositório vitrine (o botão aparece quando ele existir)
+  live_url         VARCHAR(255)     NULL,                     -- página "Ver projeto": projetos/<slug>.html
   cover_image      VARCHAR(255)     NULL,                     -- caminho relativo: assets/everycapital.webp
   is_featured      BOOLEAN          NOT NULL DEFAULT FALSE,
   featured_order   SMALLINT UNSIGNED NOT NULL DEFAULT 999,    -- menor = aparece primeiro
@@ -156,7 +157,24 @@ INSERT INTO technologies (name, slug, pillar, is_highlight) VALUES
   ('React',         'react',        'frontend', FALSE),
   ('Node.js',       'nodejs',       'backend',  TRUE),
   ('Git / GitHub',  'git',          'tools',    FALSE),
-  ('SEO',           'seo',          'tools',    FALSE);
+  ('SEO',           'seo',          'tools',    FALSE),
+  ('FastAPI', 'fastapi', 'backend', TRUE),
+  ('Machine Learning', 'machine-learning', 'ai_data', TRUE),
+  ('Power BI', 'power-bi', 'ai_data', FALSE),
+  ('Docker', 'docker', 'tools', FALSE),
+  ('Claude', 'claude', 'ai_data', TRUE),
+  ('WebGL', 'webgl', 'frontend', FALSE),
+  ('macOS', 'macos', 'tools', FALSE),
+  ('IA local', 'ia-local', 'ai_data', TRUE),
+  ('Reconhecimento de voz', 'reconhecimento-de-voz', 'ai_data', TRUE),
+  ('Whisper', 'whisper', 'ai_data', FALSE),
+  ('Ollama', 'ollama', 'ai_data', FALSE),
+  ('SQLite', 'sqlite', 'database', FALSE),
+  ('PostgreSQL', 'postgresql', 'database', FALSE),
+  ('Supabase', 'supabase', 'database', FALSE),
+  ('PWA', 'pwa', 'frontend', FALSE),
+  ('Web Scraping', 'web-scraping', 'python', FALSE),
+  ('Vite', 'vite', 'frontend', FALSE);
 
 
 -- =====================================================================
@@ -167,124 +185,199 @@ INSERT INTO technologies (name, slug, pillar, is_highlight) VALUES
 -- =====================================================================
 INSERT INTO projects
   (slug, title, tagline, summary, impact, status, category,
-   github_url, live_url, cover_image, is_featured, featured_order, started_at, finished_at)
+   github_url, github_repo, live_url, cover_image, is_featured, featured_order)
 VALUES
   ('everyfounder', 'EveryFounder',
    'Sites profissionais e acessíveis para micro e pequenas empresas.',
    'Plataforma digital para desenvolvimento e entrega de websites profissionais para PMEs: processo padronizado de briefing, design, desenvolvimento e publicação, com foco em performance, SEO e conversão.',
    'Coloca negócios locais no digital com um site que gera contato, não só presença.',
    'active', 'saas',
-   NULL, NULL, NULL, TRUE, 1, NULL, NULL),
+   NULL, 'Vitrine-EveryFounder', 'projetos/everyfounder.html',
+   'projetos/imagens/everyfounder-inicio.webp', TRUE, 1),
 
   ('everycapital', 'EveryCapital',
    'Gestão financeira pessoal e empresarial (CPF/CNPJ) orientada a dados.',
-   'Plataforma completa de controle financeiro com categorização de despesas, relatórios e dashboards analíticos. Modelagem relacional que separa perfis CPF e CNPJ e prepara a base para categorização automática com IA.',
+   'Plataforma web de controle financeiro: contas, receitas e despesas, compras parceladas, metas, relatórios em PDF e cotações da bolsa, do câmbio e de criptomoedas. Plano grátis e Premium, com os limites aplicados no servidor.',
    'Transforma extrato bruto em decisão: para onde o dinheiro vai e o que ajustar.',
    'in_progress', 'saas',
-   NULL, NULL, NULL, TRUE, 2, NULL, NULL),
+   'https://github.com/LucasPacifico0/Vitrine---EveryCapital', NULL, 'projetos/everycapital.html',
+   'projetos/imagens/everycapital-visao-geral.webp', TRUE, 2),
+
+  ('revizai', 'RevizAI',
+   'Inteligência de estudos feita só para o ENEM.',
+   'Cruza o que mais cai na prova, o que o estudante mais erra e quanta energia ele tem no dia para montar o plano de estudo. Inclui Modo Foco, mapa de calor dos assuntos e relatórios em PDF.',
+   'Troca o cronograma fixo por um plano que muda com o estudante.',
+   'in_progress', 'ai_data',
+   NULL, 'Vitrine-RevizAI', 'projetos/revizai.html',
+   'projetos/imagens/revizai-painel.webp', FALSE, 3),
+
+  ('painel-garmin', 'Painel Garmin + Claude',
+   'Meus treinos e minha recuperação na tela do Mac, atualizados sozinhos.',
+   'Widget grande que mora na mesa do Mac e lê os dados do relógio Garmin: energia, sono, carga de treino, evolução e um corpo em 3D com a fadiga estimada de cada músculo. A ficha de musculação é enviada pelo Claude, em conversa.',
+   'Responde em segundos se hoje é dia de treinar forte ou de descansar.',
+   'active', 'ai_data',
+   NULL, 'Vitrine-Painel-Garmin-Claude', 'projetos/painel-garmin.html',
+   'projetos/imagens/painel-garmin-hoje.webp', FALSE, 4),
+
+  ('jarvis', 'Jarvis',
+   'Assistente de voz em português que roda no próprio computador.',
+   'Abre aplicativos, projetos e sites, digita o que eu falo, clica, rola a página e cuida de tarefas e lembretes. Voz, escuta e inteligência rodam na máquina, sem mensalidade e sem enviar áudio para a internet.',
+   'Menos teclado e mouse: o computador obedece por voz.',
+   'active', 'ai_data',
+   NULL, 'Vitrine-Jarvis', 'projetos/jarvis.html',
+   'projetos/imagens/jarvis-tarde.webp', FALSE, 5),
 
   ('everynutri', 'EveryNutri',
-   'Planos alimentares, calorias e metas — nutricionista e paciente no mesmo lugar.',
-   'Aplicação web para nutricionistas e clientes gerenciarem planos alimentares, acompanhamento calórico e metas nutricionais, com banco relacional para histórico de evolução.',
+   'O plano do consultório, seguido no dia a dia.',
+   'Aplicação web em que o paciente registra o que comeu em medidas caseiras, vê quanto falta para as metas do plano e chega à consulta com um relatório em PDF. Usa a tabela brasileira de alimentos TACO.',
    'Reduz o atrito entre consulta e rotina: o plano sai do PDF e vira acompanhamento.',
    'mvp', 'saas',
-   NULL, NULL, NULL, FALSE, 3, NULL, NULL),
+   NULL, 'Vitrine-EveryNutri', 'projetos/everynutri.html',
+   'projetos/imagens/everynutri-painel.webp', FALSE, 6),
+
+  ('radar-estagios', 'Radar de Estágios',
+   'Vagas de estágio em tecnologia reunidas em um só painel.',
+   'Robôs procuram vagas de estágio em sites de emprego, removem as repetidas, classificam por área e guardam no banco. O painel mostra as novas primeiro, com uma nota de aderência ao meu perfil.',
+   'Uma tela no lugar de várias buscas repetidas todo dia.',
+   'mvp', 'database',
+   NULL, 'Vitrine-Radar-de-Estagios', 'projetos/radar-estagios.html',
+   'projetos/imagens/radar-estagios-feed.webp', FALSE, 7),
 
   ('clinica-dra-gabriela', 'Clínica Dra. Gabriela Medeiros',
-   'Website responsivo para a área médica.',
-   'Website institucional responsivo construído com HTML, CSS e JavaScript Vanilla: hierarquia clara de informação, apresentação de especialidades e caminho direto para contato/agendamento.',
+   'Site institucional para angiologia e cirurgia vascular.',
+   'Site da angiologista e cirurgiã vascular Dra. Gabriela Medeiros: apresentação, tratamentos, perguntas frequentes, carrossel de vídeos educativos e caminho direto para o agendamento pelo WhatsApp.',
    'Presença digital profissional que transmite confiança ao paciente antes da consulta.',
    'concluded', 'client_work',
-   NULL, 'https://SEU-LINK-AQUI.com', NULL, FALSE, 4, NULL, NULL),
+   NULL, 'Vitrine-Clinica-Dra-Gabriela', 'projetos/clinica-dra-gabriela.html',
+   'projetos/imagens/clinica-dra-gabriela-ilustracao.webp', FALSE, 8),
 
   ('tonny-cabelos', 'Tonny Cabelos',
    'Landing page comercial focada em agendamentos.',
    'Landing page para salão de beleza estruturada para conversão: proposta de valor no topo, prova social, serviços e CTA de agendamento sempre visível.',
    'Página desenhada com um único objetivo: transformar visita em horário marcado.',
    'concluded', 'client_work',
-   NULL, 'https://SEU-LINK-AQUI.com', NULL, FALSE, 5, NULL, NULL),
+   NULL, 'Vitrine-Tonny-Cabelos', 'projetos/tonny-cabelos.html',
+   'projetos/imagens/tonny-cabelos-ilustracao.webp', FALSE, 9),
 
   ('projeto-locadora', 'Sistema de Locadora de Veículos',
    'Sistema de locação de veículos: regras de negócio em Python e painel web interativo.',
    'Começou como sistema em linha de comando em Python (cadastro de veículos, clientes e colaboradores, controle de estoque, seguro de 25% e desconto progressivo de 5%, 10% e 20%) e ganhou um front-end web com painel, simulação de valor em tempo real, comprovante, devolução e relatório financeiro.',
    'Precificação automatizada: do pedido ao comprovante sem nenhuma conta manual.',
    'concluded', 'database',
-   NULL, 'locadora/', NULL, FALSE, 6, NULL, NULL);
+   NULL, 'Vitrine-Locadora-de-Veiculos', 'projetos/projeto-locadora.html',
+   'projetos/imagens/projeto-locadora-painel.webp', FALSE, 10);
 
-
--- Categorias de filtro (inclui a principal + secundárias)
 INSERT INTO project_categories (project_id, category)
-SELECT p.id, c.category
-FROM projects p
-JOIN (
-  SELECT 'everyfounder' AS slug, 'saas'        AS category UNION ALL
-  SELECT 'everyfounder',          'web_dev'                 UNION ALL
-  SELECT 'everycapital',             'saas'                    UNION ALL
-  SELECT 'everycapital',             'database'                UNION ALL
-  SELECT 'everycapital',             'ai_data'                 UNION ALL
-  SELECT 'everynutri',            'saas'                    UNION ALL
-  SELECT 'everynutri',            'database'                UNION ALL
-  SELECT 'clinica-dra-gabriela',  'client_work'             UNION ALL
-  SELECT 'clinica-dra-gabriela',  'web_dev'                 UNION ALL
-  SELECT 'tonny-cabelos',         'client_work'             UNION ALL
-  SELECT 'tonny-cabelos',         'web_dev'                 UNION ALL
-  SELECT 'projeto-locadora',      'database'                UNION ALL
-  SELECT 'projeto-locadora',      'web_dev'
+SELECT p.id, c.category FROM projects p JOIN (
+  SELECT 'everyfounder' AS slug, 'saas' AS category UNION ALL
+  SELECT 'everyfounder', 'web_dev' UNION ALL
+  SELECT 'everycapital', 'saas' UNION ALL
+  SELECT 'everycapital', 'database' UNION ALL
+  SELECT 'everycapital', 'ai_data' UNION ALL
+  SELECT 'revizai', 'ai_data' UNION ALL
+  SELECT 'revizai', 'database' UNION ALL
+  SELECT 'revizai', 'saas' UNION ALL
+  SELECT 'painel-garmin', 'ai_data' UNION ALL
+  SELECT 'jarvis', 'ai_data' UNION ALL
+  SELECT 'everynutri', 'saas' UNION ALL
+  SELECT 'everynutri', 'database' UNION ALL
+  SELECT 'radar-estagios', 'database' UNION ALL
+  SELECT 'radar-estagios', 'ai_data' UNION ALL
+  SELECT 'radar-estagios', 'web_dev' UNION ALL
+  SELECT 'clinica-dra-gabriela', 'client_work' UNION ALL
+  SELECT 'clinica-dra-gabriela', 'web_dev' UNION ALL
+  SELECT 'tonny-cabelos', 'client_work' UNION ALL
+  SELECT 'tonny-cabelos', 'web_dev' UNION ALL
+  SELECT 'projeto-locadora', 'database' UNION ALL
+  SELECT 'projeto-locadora', 'web_dev'
 ) c ON c.slug = p.slug;
 
-
--- Stack de cada projeto (por slug → sem depender de IDs fixos)
 INSERT INTO project_technologies (project_id, technology_id, display_order)
-SELECT p.id, t.id, s.ord
-FROM (
-  SELECT 'everyfounder' AS p, 'html5' AS t, 1 AS ord UNION ALL
-  SELECT 'everyfounder', 'css3',          2 UNION ALL
-  SELECT 'everyfounder', 'javascript',    3 UNION ALL
-  SELECT 'everyfounder', 'seo',           4 UNION ALL
-  SELECT 'everycapital', 'javascript',    1 UNION ALL
-  SELECT 'everycapital', 'nodejs',        2 UNION ALL
-  SELECT 'everycapital', 'mysql',         3 UNION ALL
-  SELECT 'everycapital', 'data-modeling', 4 UNION ALL
-  SELECT 'everycapital', 'html5',         5 UNION ALL
-  SELECT 'everycapital', 'css3',          6 UNION ALL
-  SELECT 'everycapital', 'data-viz',      7 UNION ALL
-  SELECT 'everynutri',   'python',        1 UNION ALL
-  SELECT 'everynutri',   'mysql',         2 UNION ALL
-  SELECT 'everynutri',   'javascript',    3 UNION ALL
-  SELECT 'clinica-dra-gabriela', 'html5',      1 UNION ALL
-  SELECT 'clinica-dra-gabriela', 'css3',       2 UNION ALL
-  SELECT 'clinica-dra-gabriela', 'javascript', 3 UNION ALL
-  SELECT 'tonny-cabelos', 'html5',      1 UNION ALL
-  SELECT 'tonny-cabelos', 'css3',       2 UNION ALL
-  SELECT 'tonny-cabelos', 'javascript', 3 UNION ALL
-  SELECT 'tonny-cabelos', 'seo',        4 UNION ALL
-  SELECT 'projeto-locadora', 'python',     1 UNION ALL
-  SELECT 'projeto-locadora', 'javascript', 2 UNION ALL
-  SELECT 'projeto-locadora', 'html5',      3 UNION ALL
-  SELECT 'projeto-locadora', 'css3',       4 UNION ALL
-  SELECT 'projeto-locadora', 'git',        5
+SELECT p.id, t.id, s.ord FROM (
+  SELECT 'everyfounder' AS p, 'HTML5' AS t, 1 AS ord UNION ALL
+  SELECT 'everyfounder', 'CSS3', 2 UNION ALL
+  SELECT 'everyfounder', 'JavaScript', 3 UNION ALL
+  SELECT 'everyfounder', 'SEO', 4 UNION ALL
+  SELECT 'everycapital', 'JavaScript', 1 UNION ALL
+  SELECT 'everycapital', 'Node.js', 2 UNION ALL
+  SELECT 'everycapital', 'MySQL', 3 UNION ALL
+  SELECT 'everycapital', 'Modelagem de Dados', 4 UNION ALL
+  SELECT 'everycapital', 'Tailwind CSS', 5 UNION ALL
+  SELECT 'everycapital', 'Data Viz', 6 UNION ALL
+  SELECT 'revizai', 'Python', 1 UNION ALL
+  SELECT 'revizai', 'FastAPI', 2 UNION ALL
+  SELECT 'revizai', 'Machine Learning', 3 UNION ALL
+  SELECT 'revizai', 'MySQL', 4 UNION ALL
+  SELECT 'revizai', 'Tailwind CSS', 5 UNION ALL
+  SELECT 'revizai', 'JavaScript', 6 UNION ALL
+  SELECT 'revizai', 'Power BI', 7 UNION ALL
+  SELECT 'revizai', 'Docker', 8 UNION ALL
+  SELECT 'painel-garmin', 'Python', 1 UNION ALL
+  SELECT 'painel-garmin', 'Claude', 2 UNION ALL
+  SELECT 'painel-garmin', 'Data Viz', 3 UNION ALL
+  SELECT 'painel-garmin', 'JavaScript', 4 UNION ALL
+  SELECT 'painel-garmin', 'WebGL', 5 UNION ALL
+  SELECT 'painel-garmin', 'macOS', 6 UNION ALL
+  SELECT 'jarvis', 'Python', 1 UNION ALL
+  SELECT 'jarvis', 'IA local', 2 UNION ALL
+  SELECT 'jarvis', 'Reconhecimento de voz', 3 UNION ALL
+  SELECT 'jarvis', 'Whisper', 4 UNION ALL
+  SELECT 'jarvis', 'Ollama', 5 UNION ALL
+  SELECT 'jarvis', 'SQLite', 6 UNION ALL
+  SELECT 'jarvis', 'JavaScript', 7 UNION ALL
+  SELECT 'everynutri', 'JavaScript', 1 UNION ALL
+  SELECT 'everynutri', 'HTML5', 2 UNION ALL
+  SELECT 'everynutri', 'CSS3', 3 UNION ALL
+  SELECT 'everynutri', 'PostgreSQL', 4 UNION ALL
+  SELECT 'everynutri', 'Supabase', 5 UNION ALL
+  SELECT 'everynutri', 'PWA', 6 UNION ALL
+  SELECT 'radar-estagios', 'Python', 1 UNION ALL
+  SELECT 'radar-estagios', 'FastAPI', 2 UNION ALL
+  SELECT 'radar-estagios', 'MySQL', 3 UNION ALL
+  SELECT 'radar-estagios', 'Web Scraping', 4 UNION ALL
+  SELECT 'radar-estagios', 'JavaScript', 5 UNION ALL
+  SELECT 'radar-estagios', 'Tailwind CSS', 6 UNION ALL
+  SELECT 'clinica-dra-gabriela', 'React', 1 UNION ALL
+  SELECT 'clinica-dra-gabriela', 'Vite', 2 UNION ALL
+  SELECT 'clinica-dra-gabriela', 'Tailwind CSS', 3 UNION ALL
+  SELECT 'clinica-dra-gabriela', 'JavaScript', 4 UNION ALL
+  SELECT 'tonny-cabelos', 'HTML5', 1 UNION ALL
+  SELECT 'tonny-cabelos', 'CSS3', 2 UNION ALL
+  SELECT 'tonny-cabelos', 'JavaScript', 3 UNION ALL
+  SELECT 'tonny-cabelos', 'SEO', 4 UNION ALL
+  SELECT 'projeto-locadora', 'Python', 1 UNION ALL
+  SELECT 'projeto-locadora', 'JavaScript', 2 UNION ALL
+  SELECT 'projeto-locadora', 'HTML5', 3 UNION ALL
+  SELECT 'projeto-locadora', 'CSS3', 4 UNION ALL
+  SELECT 'projeto-locadora', 'Git / GitHub', 5
 ) s
-JOIN projects     p ON p.slug = s.p
-JOIN technologies t ON t.slug = s.t;
+JOIN projects p ON p.slug = s.p
+JOIN technologies t ON t.name = s.t;
 
-
--- Métricas de impacto
 INSERT INTO project_metrics (project_id, label, value, unit, metric_type, display_order)
-SELECT p.id, m.label, m.value, m.unit, m.mtype, m.ord
-FROM (
-  SELECT 'everyfounder' AS p, 'Público-alvo' AS label, 'PMEs' AS value, NULL AS unit, 'business' AS mtype, 1 AS ord UNION ALL
-  SELECT 'everyfounder', 'Entrega',            'Mobile-first', NULL, 'technical', 2 UNION ALL
-  SELECT 'everycapital',    'Perfis suportados',  'CPF + CNPJ',   NULL, 'business',  1 UNION ALL
-  SELECT 'everycapital', 'Modelo de negócio',  'Freemium',     NULL, 'business',  2 UNION ALL
-  SELECT 'everycapital', 'Camada analítica',   'Dashboards',   NULL, 'technical', 3 UNION ALL
-  SELECT 'everynutri',   'Usuários',           'Nutri + Paciente', NULL, 'business', 1 UNION ALL
-  SELECT 'everynutri',   'Fase',               'MVP',          NULL, 'technical', 2 UNION ALL
-  SELECT 'clinica-dra-gabriela', 'Dependências', '0',          'libs', 'technical', 1 UNION ALL
-  SELECT 'clinica-dra-gabriela', 'Layout',       'Responsivo', NULL,  'technical', 2 UNION ALL
-  SELECT 'tonny-cabelos', 'Objetivo',          'Agendamento',  NULL, 'business',  1 UNION ALL
-  SELECT 'tonny-cabelos', 'CTA',               'Sempre visível', NULL, 'technical', 2 UNION ALL
+SELECT p.id, m.label, m.value, m.unit, m.metric_type, m.ord FROM (
+  SELECT 'everyfounder' AS p, 'Público-alvo' AS label, 'PMEs' AS value, NULL AS unit, 'business' AS metric_type, 1 AS ord UNION ALL
+  SELECT 'everyfounder', 'Entrega', 'Mobile-first', NULL, 'technical', 2 UNION ALL
+  SELECT 'everycapital', 'Perfis', 'Pessoal + Empresa', NULL, 'business', 1 UNION ALL
+  SELECT 'everycapital', 'Modelo de negócio', 'Grátis + Premium', NULL, 'business', 2 UNION ALL
+  SELECT 'everycapital', 'Testes automáticos', '66', NULL, 'technical', 3 UNION ALL
+  SELECT 'everycapital', 'Equipe', 'Dupla', NULL, 'business', 4 UNION ALL
+  SELECT 'revizai', 'Público', 'ENEM', NULL, 'business', 1 UNION ALL
+  SELECT 'revizai', 'Testes automáticos', '40', NULL, 'technical', 2 UNION ALL
+  SELECT 'painel-garmin', 'Atualização', '15', 'min', 'technical', 1 UNION ALL
+  SELECT 'painel-garmin', 'Corpo em 3D', 'Fadiga muscular', NULL, 'technical', 2 UNION ALL
+  SELECT 'jarvis', 'Áudio enviado', 'Nenhum', NULL, 'technical', 1 UNION ALL
+  SELECT 'jarvis', 'Sistemas', 'Mac + Windows', NULL, 'technical', 2 UNION ALL
+  SELECT 'everynutri', 'Alimentos', '608', NULL, 'technical', 1 UNION ALL
+  SELECT 'everynutri', 'Fase', 'MVP', NULL, 'technical', 2 UNION ALL
+  SELECT 'radar-estagios', 'Coleta', 'a cada 6', 'h', 'technical', 1 UNION ALL
+  SELECT 'radar-estagios', 'Testes automáticos', '10', NULL, 'technical', 2 UNION ALL
+  SELECT 'clinica-dra-gabriela', 'Cliente', 'Área médica', NULL, 'business', 1 UNION ALL
+  SELECT 'clinica-dra-gabriela', 'Layout', 'Responsivo', NULL, 'technical', 2 UNION ALL
+  SELECT 'tonny-cabelos', 'Objetivo', 'Agendamento', NULL, 'business', 1 UNION ALL
+  SELECT 'tonny-cabelos', 'CTA', 'Sempre visível', NULL, 'technical', 2 UNION ALL
   SELECT 'projeto-locadora', 'Desconto progressivo', 'até 20', '%', 'business', 1 UNION ALL
-  SELECT 'projeto-locadora', 'Interfaces',         'CLI + Web', NULL, 'technical', 2
+  SELECT 'projeto-locadora', 'Interfaces', 'CLI + Web', NULL, 'technical', 2
 ) m
 JOIN projects p ON p.slug = m.p;
 
@@ -296,7 +389,7 @@ JOIN projects p ON p.slug = m.p;
 CREATE VIEW v_portfolio_projects AS
 SELECT
   p.id, p.slug, p.title, p.tagline, p.summary, p.impact,
-  p.status, p.category, p.github_url, p.live_url, p.cover_image,
+  p.status, p.category, p.github_url, p.github_repo, p.live_url, p.cover_image,
   p.is_featured, p.featured_order,
   (SELECT JSON_ARRAYAGG(pc.category)
      FROM project_categories pc
