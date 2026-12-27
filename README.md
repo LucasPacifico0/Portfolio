@@ -44,7 +44,7 @@ desativado ("Em breve")**, então o site já pode ir ao ar e você vai trocando 
 - [x] WhatsApp, LinkedIn e GitHub no `index.html`
 - [x] "Ver projeto" de cada cartão abre `projetos/<slug>.html`
 - [x] O botão **GitHub** aparece sozinho quando existir um repositório público com o nome que está em `github_repo`
-- [ ] Trocar as ilustrações da Clínica Dra. Gabriela Medeiros e da Tonny Cabelos por telas reais
+- [ ] Trocar a ilustração da Clínica Dra. Gabriela Medeiros por telas reais
       (mesmo nome de arquivo em `projetos/imagens/`)
 
 Dica: no VS Code, `Ctrl+Shift+F` → busque `SEU` para achar todos de uma vez.
